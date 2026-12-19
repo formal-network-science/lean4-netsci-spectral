@@ -1,8 +1,9 @@
-# The papers of this hub, one [[paper]] per repository to be, grouped by family: the spectra of
-# graphs and of their operators, Cheeger inequalities and expansion. It has no families yet: the
-# maintainer chooses them with its first papers.
+# The papers of this hub, one [[paper]] per repository to be, grouped by family: Laplacians, cuts
+# and expansion, the perturbation and concentration of spectra, non-backtracking operators, and
+# effective resistances and sparsification.
 #
-# Each formalization records the exact citation of its paper in its Phase 0, and corrects the entry
+# The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
+# formalization records the exact citation of its paper in its Phase 0, and corrects the entry
 # here.
 #
 # Fields of a paper:
@@ -30,3 +31,107 @@
 #   covered_by  what is already formalized, and where
 #   note        anything else
 #   starred     true for a starred paper, on the shorter route through the field
+
+[[family]]
+id = 1
+title = "Laplacians, cuts and expansion"
+
+[[family]]
+id = 2
+title = "Perturbation and concentration"
+
+[[family]]
+id = 3
+title = "Non-backtracking operators"
+
+[[family]]
+id = 4
+title = "Resistance and sparsification"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Laplacians, cuts and expansion
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "fiedler1973"
+family = 1
+order = 1
+authors = "Fiedler"
+year = "1973"
+title = "Algebraic connectivity of graphs"
+url = "https://doi.org/10.21136/CMJ.1973.101168"
+kind = "theory"
+root = "Fiedler1973"
+status = "todo"
+
+[[paper]]
+id = "lee2014"
+family = 1
+order = 2
+authors = "Lee, Oveis Gharan, Trevisan"
+year = "2014"
+title = "Multiway Spectral Partitioning and Higher-Order Cheeger Inequalities"
+url = "https://doi.org/10.1145/2665063"
+kind = "theory+algorithm"
+root = "Lee2014"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Perturbation and concentration
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "yu2015"
+family = 2
+order = 1
+authors = "Yu, Wang, Samworth"
+year = "2015"
+title = "A useful variant of the Davis–Kahan theorem for statisticians"
+url = "https://doi.org/10.1093/biomet/asv008"
+kind = "theory"
+root = "Yu2015"
+status = "todo"
+
+[[paper]]
+id = "le2017"
+family = 2
+order = 2
+authors = "Le, Levina, Vershynin"
+year = "2017"
+title = "Concentration and regularization of random graphs"
+url = "https://doi.org/10.1002/rsa.20713"
+kind = "theory"
+root = "Le2017"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 3. Non-backtracking operators
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "bordenave2018"
+family = 3
+order = 1
+authors = "Bordenave, Lelarge, Massoulié"
+year = "2018"
+title = "Nonbacktracking spectrum of random graphs: Community detection and nonregular Ramanujan graphs"
+url = "https://doi.org/10.1214/16-AOP1142"
+kind = "theory"
+root = "Bordenave2018"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 4. Resistance and sparsification
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "spielman2011"
+family = 4
+order = 1
+authors = "Spielman, Srivastava"
+year = "2011"
+title = "Graph Sparsification by Effective Resistances"
+url = "https://doi.org/10.1137/080734029"
+kind = "theory+algorithm"
+root = "Spielman2011"
+status = "todo"
