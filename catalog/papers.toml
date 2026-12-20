@@ -63,6 +63,7 @@ url = "https://doi.org/10.21136/CMJ.1973.101168"
 kind = "theory"
 root = "Fiedler1973"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "lee2014"
@@ -119,6 +120,7 @@ url = "https://doi.org/10.1214/16-AOP1142"
 kind = "theory"
 root = "Bordenave2018"
 status = "todo"
+starred = true
 
 # ---------------------------------------------------------------------------------------------
 # 4. Resistance and sparsification
