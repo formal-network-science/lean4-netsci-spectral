@@ -67,9 +67,21 @@ commit = "ba4c023817ef9b9a8e6021ead89b577588b3189e"
 starred = true
 
 [[paper]]
-id = "fiedler1975"
+id = "donath1973"
 family = 1
 order = 2
+authors = "Donath, Hoffman"
+year = "1973"
+title = "Lower Bounds for the Partitioning of Graphs"
+url = "https://doi.org/10.1147/rd.175.0420"
+kind = "theory"
+root = "Donath1973"
+status = "todo"
+
+[[paper]]
+id = "fiedler1975"
+family = 1
+order = 3
 authors = "Fiedler"
 year = "1975"
 title = "A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory"
@@ -79,9 +91,21 @@ root = "Fiedler1975"
 status = "todo"
 
 [[paper]]
+id = "dodziuk1984"
+family = 1
+order = 4
+authors = "Dodziuk"
+year = "1984"
+title = "Difference equations, isoperimetric inequality and transience of certain random walks"
+url = "https://doi.org/10.1090/S0002-9947-1984-0743744-X"
+kind = "theory"
+root = "Dodziuk1984"
+status = "todo"
+
+[[paper]]
 id = "alon1985"
 family = 1
-order = 3
+order = 5
 authors = "Alon, Milman"
 year = "1985"
 title = "λ1, Isoperimetric inequalities for graphs, and superconcentrators"
@@ -94,7 +118,7 @@ starred = true
 [[paper]]
 id = "alon1986"
 family = 1
-order = 4
+order = 6
 authors = "Alon"
 year = "1986"
 title = "Eigenvalues and expanders"
@@ -106,7 +130,7 @@ status = "todo"
 [[paper]]
 id = "lubotzky1988"
 family = 1
-order = 5
+order = 7
 authors = "Lubotzky, Phillips, Sarnak"
 year = "1988"
 title = "Ramanujan graphs"
@@ -117,9 +141,21 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "lawler1988"
+family = 1
+order = 8
+authors = "Lawler, Sokal"
+year = "1988"
+title = "Bounds on the L² spectrum for Markov chains and Markov processes: a generalization of Cheeger’s inequality"
+url = "https://doi.org/10.1090/S0002-9947-1988-0930082-9"
+kind = "theory"
+root = "Lawler1988"
+status = "todo"
+
+[[paper]]
 id = "sinclair1989"
 family = 1
-order = 6
+order = 9
 authors = "Sinclair, Jerrum"
 year = "1989"
 title = "Approximate counting, uniform generation and rapidly mixing Markov chains"
@@ -129,9 +165,21 @@ root = "Sinclair1989"
 status = "todo"
 
 [[paper]]
+id = "nilli1991"
+family = 1
+order = 10
+authors = "Nilli"
+year = "1991"
+title = "On the second eigenvalue of a graph"
+url = "https://doi.org/10.1016/0012-365X(91)90112-F"
+kind = "theory"
+root = "Nilli1991"
+status = "todo"
+
+[[paper]]
 id = "leighton1999"
 family = 1
-order = 7
+order = 11
 authors = "Leighton, Rao"
 year = "1999"
 title = "Multicommodity max-flow min-cut theorems and their use in designing approximation algorithms"
@@ -143,7 +191,7 @@ status = "todo"
 [[paper]]
 id = "hoory2006"
 family = 1
-order = 8
+order = 12
 authors = "Hoory, Linial, Wigderson"
 year = "2006"
 title = "Expander graphs and their applications"
@@ -155,7 +203,7 @@ status = "todo"
 [[paper]]
 id = "arora2009"
 family = 1
-order = 9
+order = 13
 authors = "Arora, Rao, Vazirani"
 year = "2009"
 title = "Expander flows, geometric embeddings and graph partitioning"
@@ -167,7 +215,7 @@ status = "todo"
 [[paper]]
 id = "louis2012"
 family = 1
-order = 10
+order = 14
 authors = "Louis, Raghavendra, Tetali, Vempala"
 year = "2012"
 title = "Many sparse cuts via higher eigenvalues"
@@ -179,7 +227,7 @@ status = "todo"
 [[paper]]
 id = "kwok2013"
 family = 1
-order = 11
+order = 15
 authors = "Kwok, Lau, Lee, Oveis Gharan, Trevisan"
 year = "2013"
 title = "Improved Cheeger's inequality: analysis of spectral partitioning algorithms through higher order spectral gap"
@@ -191,7 +239,7 @@ status = "todo"
 [[paper]]
 id = "lee2014"
 family = 1
-order = 12
+order = 16
 authors = "Lee, Oveis Gharan, Trevisan"
 year = "2014"
 title = "Multiway Spectral Partitioning and Higher-Order Cheeger Inequalities"
@@ -204,7 +252,7 @@ starred = true
 [[paper]]
 id = "marcus2015"
 family = 1
-order = 13
+order = 17
 authors = "Marcus, Spielman, Srivastava"
 year = "2015"
 title = "Interlacing families I: Bipartite Ramanujan graphs of all degrees"
@@ -216,7 +264,7 @@ status = "todo"
 [[paper]]
 id = "peng2017"
 family = 1
-order = 14
+order = 18
 authors = "Peng, Sun, Zanetti"
 year = "2017"
 title = "Partitioning Well-Clustered Graphs: Spectral Clustering Works!"
@@ -230,17 +278,16 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "furedi1981"
+id = "friedman1989"
 family = 2
 order = 1
-authors = "Füredi, Komlós"
-year = "1981"
-title = "The eigenvalues of random symmetric matrices"
-url = "https://doi.org/10.1007/BF02579329"
+authors = "Friedman, Kahn, Szemerédi"
+year = "1989"
+title = "On the Second Eigenvalue in Random Regular Graphs"
+url = "https://doi.org/10.1145/73007.73063"
 kind = "theory"
-root = "Furedi1981"
+root = "Friedman1989"
 status = "todo"
-starred = true
 
 [[paper]]
 id = "alon1997"
@@ -317,21 +364,9 @@ status = "todo"
 note = "A preprint, on arXiv only (0911.0600)."
 
 [[paper]]
-id = "benaych-georges2011"
-family = 2
-order = 8
-authors = "Benaych-Georges, Nadakuditi"
-year = "2011"
-title = "The eigenvalues and eigenvectors of finite, low rank perturbations of large random matrices"
-url = "https://doi.org/10.1016/j.aim.2011.02.007"
-kind = "theory"
-root = "BenaychGeorges2011"
-status = "todo"
-
-[[paper]]
 id = "chung2011"
 family = 2
-order = 9
+order = 8
 authors = "Chung, Radcliffe"
 year = "2011"
 title = "On the Spectra of General Random Graphs"
@@ -341,33 +376,9 @@ root = "Chung2011"
 status = "todo"
 
 [[paper]]
-id = "yu2015"
-family = 2
-order = 10
-authors = "Yu, Wang, Samworth"
-year = "2015"
-title = "A useful variant of the Davis–Kahan theorem for statisticians"
-url = "https://doi.org/10.1093/biomet/asv008"
-kind = "theory"
-root = "Yu2015"
-status = "todo"
-
-[[paper]]
-id = "bandeira2016"
-family = 2
-order = 11
-authors = "Bandeira, van Handel"
-year = "2016"
-title = "Sharp nonasymptotic bounds on the norm of random matrices with independent entries"
-url = "https://doi.org/10.1214/15-AOP1025"
-kind = "theory"
-root = "Bandeira2016"
-status = "todo"
-
-[[paper]]
 id = "le2017"
 family = 2
-order = 12
+order = 9
 authors = "Le, Levina, Vershynin"
 year = "2017"
 title = "Concentration and regularization of random graphs"
@@ -382,9 +393,45 @@ starred = true
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "angel2015"
+id = "hashimoto1989"
 family = 3
 order = 1
+authors = "Hashimoto"
+year = "1989"
+title = "Zeta Functions of Finite Graphs and Representations of p-Adic Groups"
+url = "https://doi.org/10.1016/B978-0-12-330580-0.50015-X"
+kind = "theory"
+root = "Hashimoto1989"
+status = "todo"
+
+[[paper]]
+id = "bass1992"
+family = 3
+order = 2
+authors = "Bass"
+year = "1992"
+title = "The Ihara-Selberg Zeta Function of a Tree Lattice"
+url = "https://doi.org/10.1142/S0129167X92000357"
+kind = "theory"
+root = "Bass1992"
+status = "todo"
+
+[[paper]]
+id = "stark1996"
+family = 3
+order = 3
+authors = "Stark, Terras"
+year = "1996"
+title = "Zeta Functions of Finite Graphs and Coverings"
+url = "https://doi.org/10.1006/aima.1996.0050"
+kind = "theory"
+root = "Stark1996"
+status = "todo"
+
+[[paper]]
+id = "angel2015"
+family = 3
+order = 4
 authors = "Angel, Friedman, Hoory"
 year = "2015"
 title = "The non-backtracking spectrum of the universal cover of a graph"
@@ -396,7 +443,7 @@ status = "todo"
 [[paper]]
 id = "bordenave2018"
 family = 3
-order = 2
+order = 5
 authors = "Bordenave, Lelarge, Massoulié"
 year = "2018"
 title = "Nonbacktracking spectrum of random graphs: Community detection and nonregular Ramanujan graphs"
@@ -409,7 +456,7 @@ starred = true
 [[paper]]
 id = "bordenave2020"
 family = 3
-order = 3
+order = 6
 authors = "Bordenave"
 year = "2020"
 title = "A new proof of Friedman's second eigenvalue theorem and its extension to random lifts"

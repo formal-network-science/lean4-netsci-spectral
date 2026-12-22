@@ -24,11 +24,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 14 | 1 | 0 | 0 | 13 |
-| [2. Perturbation and concentration](#2-perturbation-and-concentration) | 12 | 0 | 0 | 0 | 12 |
-| [3. Non-backtracking operators](#3-non-backtracking-operators) | 3 | 0 | 0 | 0 | 3 |
+| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 18 | 1 | 0 | 0 | 17 |
+| [2. Perturbation and concentration](#2-perturbation-and-concentration) | 9 | 0 | 0 | 0 | 9 |
+| [3. Non-backtracking operators](#3-non-backtracking-operators) | 6 | 0 | 0 | 0 | 6 |
 | [4. Resistance and sparsification](#4-resistance-and-sparsification) | 8 | 0 | 0 | 0 | 8 |
-| **All** | **37** | **1** | **0** | **0** | **36** |
+| **All** | **41** | **1** | **0** | **0** | **40** |
 
 <!-- END catalog:summary -->
 
@@ -46,11 +46,15 @@ The starred papers (★) are a shorter route through the field.
 ### 1. Laplacians, cuts and expansion
 
 - [x] ★ Fiedler (1973), [Algebraic connectivity of graphs](https://doi.org/10.21136/CMJ.1973.101168): [lean4-fiedler1973](https://github.com/formal-network-science/lean4-fiedler1973)
+- [ ] Donath, Hoffman (1973), [Lower Bounds for the Partitioning of Graphs](https://doi.org/10.1147/rd.175.0420)
 - [ ] Fiedler (1975), [A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory](https://doi.org/10.21136/CMJ.1975.101357)
+- [ ] Dodziuk (1984), [Difference equations, isoperimetric inequality and transience of certain random walks](https://doi.org/10.1090/S0002-9947-1984-0743744-X)
 - [ ] ★ Alon, Milman (1985), [λ1, Isoperimetric inequalities for graphs, and superconcentrators](https://doi.org/10.1016/0095-8956(85)90092-9)
 - [ ] Alon (1986), [Eigenvalues and expanders](https://doi.org/10.1007/BF02579166)
 - [ ] ★ Lubotzky, Phillips, Sarnak (1988), [Ramanujan graphs](https://doi.org/10.1007/BF02126799)
+- [ ] Lawler, Sokal (1988), [Bounds on the L² spectrum for Markov chains and Markov processes: a generalization of Cheeger’s inequality](https://doi.org/10.1090/S0002-9947-1988-0930082-9)
 - [ ] Sinclair, Jerrum (1989), [Approximate counting, uniform generation and rapidly mixing Markov chains](https://doi.org/10.1016/0890-5401(89)90067-9)
+- [ ] Nilli (1991), [On the second eigenvalue of a graph](https://doi.org/10.1016/0012-365X(91)90112-F)
 - [ ] Leighton, Rao (1999), [Multicommodity max-flow min-cut theorems and their use in designing approximation algorithms](https://doi.org/10.1145/331524.331526)
 - [ ] Hoory, Linial, Wigderson (2006), [Expander graphs and their applications](https://doi.org/10.1090/S0273-0979-06-01126-8)
 - [ ] Arora, Rao, Vazirani (2009), [Expander flows, geometric embeddings and graph partitioning](https://doi.org/10.1145/1502793.1502794)
@@ -62,21 +66,21 @@ The starred papers (★) are a shorter route through the field.
 
 ### 2. Perturbation and concentration
 
-- [ ] ★ Füredi, Komlós (1981), [The eigenvalues of random symmetric matrices](https://doi.org/10.1007/BF02579329)
+- [ ] Friedman, Kahn, Szemerédi (1989), [On the Second Eigenvalue in Random Regular Graphs](https://doi.org/10.1145/73007.73063)
 - [ ] Alon, Kahale (1997), [A Spectral Technique for Coloring Random 3-Colorable Graphs](https://doi.org/10.1137/S0097539794270248)
 - [ ] Chung, Lu, Vu (2003), [Spectra of random graphs with given expected degrees](https://doi.org/10.1073/pnas.0937490100)
 - [ ] Krivelevich, Sudakov (2003), [The Largest Eigenvalue of Sparse Random Graphs](https://doi.org/10.1017/S0963548302005424)
 - [ ] ★ Feige, Ofek (2005), [Spectral techniques applied to sparse random graphs](https://doi.org/10.1002/rsa.20089)
 - [ ] Friedman (2008), [A proof of Alon’s second eigenvalue conjecture and related problems](https://doi.org/10.1090/memo/0910)
 - [ ] Oliveira (2009), [Concentration of the adjacency matrix and of the Laplacian in random graphs with independent edges](https://arxiv.org/abs/0911.0600)
-- [ ] Benaych-Georges, Nadakuditi (2011), [The eigenvalues and eigenvectors of finite, low rank perturbations of large random matrices](https://doi.org/10.1016/j.aim.2011.02.007)
 - [ ] Chung, Radcliffe (2011), [On the Spectra of General Random Graphs](https://doi.org/10.37236/702)
-- [ ] Yu, Wang, Samworth (2015), [A useful variant of the Davis–Kahan theorem for statisticians](https://doi.org/10.1093/biomet/asv008)
-- [ ] Bandeira, van Handel (2016), [Sharp nonasymptotic bounds on the norm of random matrices with independent entries](https://doi.org/10.1214/15-AOP1025)
 - [ ] ★ Le, Levina, Vershynin (2017), [Concentration and regularization of random graphs](https://doi.org/10.1002/rsa.20713)
 
 ### 3. Non-backtracking operators
 
+- [ ] Hashimoto (1989), [Zeta Functions of Finite Graphs and Representations of p-Adic Groups](https://doi.org/10.1016/B978-0-12-330580-0.50015-X)
+- [ ] Bass (1992), [The Ihara-Selberg Zeta Function of a Tree Lattice](https://doi.org/10.1142/S0129167X92000357)
+- [ ] Stark, Terras (1996), [Zeta Functions of Finite Graphs and Coverings](https://doi.org/10.1006/aima.1996.0050)
 - [ ] Angel, Friedman, Hoory (2015), [The non-backtracking spectrum of the universal cover of a graph](https://doi.org/10.1090/S0002-9947-2014-06255-7)
 - [ ] ★ Bordenave, Lelarge, Massoulié (2018), [Nonbacktracking spectrum of random graphs: Community detection and nonregular Ramanujan graphs](https://doi.org/10.1214/16-AOP1142)
 - [ ] Bordenave (2020), [A new proof of Friedman's second eigenvalue theorem and its extension to random lifts](https://doi.org/10.24033/asens.2450)
