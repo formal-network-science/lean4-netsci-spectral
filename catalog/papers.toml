@@ -66,9 +66,131 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "lee2014"
+id = "fiedler1975"
 family = 1
 order = 2
+authors = "Fiedler"
+year = "1975"
+title = "A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory"
+url = "https://doi.org/10.21136/CMJ.1975.101357"
+kind = "theory"
+root = "Fiedler1975"
+status = "todo"
+
+[[paper]]
+id = "alon1985"
+family = 1
+order = 3
+authors = "Alon, Milman"
+year = "1985"
+title = "λ1, Isoperimetric inequalities for graphs, and superconcentrators"
+url = "https://doi.org/10.1016/0095-8956(85)90092-9"
+kind = "theory"
+root = "Alon1985"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "alon1986"
+family = 1
+order = 4
+authors = "Alon"
+year = "1986"
+title = "Eigenvalues and expanders"
+url = "https://doi.org/10.1007/BF02579166"
+kind = "theory"
+root = "Alon1986"
+status = "todo"
+
+[[paper]]
+id = "lubotzky1988"
+family = 1
+order = 5
+authors = "Lubotzky, Phillips, Sarnak"
+year = "1988"
+title = "Ramanujan graphs"
+url = "https://doi.org/10.1007/BF02126799"
+kind = "theory"
+root = "Lubotzky1988"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "sinclair1989"
+family = 1
+order = 6
+authors = "Sinclair, Jerrum"
+year = "1989"
+title = "Approximate counting, uniform generation and rapidly mixing Markov chains"
+url = "https://doi.org/10.1016/0890-5401(89)90067-9"
+kind = "theory"
+root = "Sinclair1989"
+status = "todo"
+
+[[paper]]
+id = "leighton1999"
+family = 1
+order = 7
+authors = "Leighton, Rao"
+year = "1999"
+title = "Multicommodity max-flow min-cut theorems and their use in designing approximation algorithms"
+url = "https://doi.org/10.1145/331524.331526"
+kind = "theory+algorithm"
+root = "Leighton1999"
+status = "todo"
+
+[[paper]]
+id = "hoory2006"
+family = 1
+order = 8
+authors = "Hoory, Linial, Wigderson"
+year = "2006"
+title = "Expander graphs and their applications"
+url = "https://doi.org/10.1090/S0273-0979-06-01126-8"
+kind = "survey"
+root = "Hoory2006"
+status = "todo"
+
+[[paper]]
+id = "arora2009"
+family = 1
+order = 9
+authors = "Arora, Rao, Vazirani"
+year = "2009"
+title = "Expander flows, geometric embeddings and graph partitioning"
+url = "https://doi.org/10.1145/1502793.1502794"
+kind = "theory+algorithm"
+root = "Arora2009"
+status = "todo"
+
+[[paper]]
+id = "louis2012"
+family = 1
+order = 10
+authors = "Louis, Raghavendra, Tetali, Vempala"
+year = "2012"
+title = "Many sparse cuts via higher eigenvalues"
+url = "https://doi.org/10.1145/2213977.2214079"
+kind = "theory+algorithm"
+root = "Louis2012"
+status = "todo"
+
+[[paper]]
+id = "kwok2013"
+family = 1
+order = 11
+authors = "Kwok, Lau, Lee, Oveis Gharan, Trevisan"
+year = "2013"
+title = "Improved Cheeger's inequality: analysis of spectral partitioning algorithms through higher order spectral gap"
+url = "https://doi.org/10.1145/2488608.2488611"
+kind = "theory"
+root = "Kwok2013"
+status = "todo"
+
+[[paper]]
+id = "lee2014"
+family = 1
+order = 12
 authors = "Lee, Oveis Gharan, Trevisan"
 year = "2014"
 title = "Multiway Spectral Partitioning and Higher-Order Cheeger Inequalities"
@@ -76,15 +198,151 @@ url = "https://doi.org/10.1145/2665063"
 kind = "theory+algorithm"
 root = "Lee2014"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "marcus2015"
+family = 1
+order = 13
+authors = "Marcus, Spielman, Srivastava"
+year = "2015"
+title = "Interlacing families I: Bipartite Ramanujan graphs of all degrees"
+url = "https://doi.org/10.4007/annals.2015.182.1.7"
+kind = "theory"
+root = "Marcus2015"
+status = "todo"
+
+[[paper]]
+id = "peng2017"
+family = 1
+order = 14
+authors = "Peng, Sun, Zanetti"
+year = "2017"
+title = "Partitioning Well-Clustered Graphs: Spectral Clustering Works!"
+url = "https://doi.org/10.1137/15M1047209"
+kind = "theory+algorithm"
+root = "Peng2017"
+status = "todo"
 
 # ---------------------------------------------------------------------------------------------
 # 2. Perturbation and concentration
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "yu2015"
+id = "furedi1981"
 family = 2
 order = 1
+authors = "Füredi, Komlós"
+year = "1981"
+title = "The eigenvalues of random symmetric matrices"
+url = "https://doi.org/10.1007/BF02579329"
+kind = "theory"
+root = "Furedi1981"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "alon1997"
+family = 2
+order = 2
+authors = "Alon, Kahale"
+year = "1997"
+title = "A Spectral Technique for Coloring Random 3-Colorable Graphs"
+url = "https://doi.org/10.1137/S0097539794270248"
+kind = "theory+algorithm"
+root = "Alon1997"
+status = "todo"
+
+[[paper]]
+id = "chung2003"
+family = 2
+order = 3
+authors = "Chung, Lu, Vu"
+year = "2003"
+title = "Spectra of random graphs with given expected degrees"
+url = "https://doi.org/10.1073/pnas.0937490100"
+kind = "theory"
+root = "Chung2003"
+status = "todo"
+
+[[paper]]
+id = "krivelevich2003"
+family = 2
+order = 4
+authors = "Krivelevich, Sudakov"
+year = "2003"
+title = "The Largest Eigenvalue of Sparse Random Graphs"
+url = "https://doi.org/10.1017/S0963548302005424"
+kind = "theory"
+root = "Krivelevich2003"
+status = "todo"
+
+[[paper]]
+id = "feige2005"
+family = 2
+order = 5
+authors = "Feige, Ofek"
+year = "2005"
+title = "Spectral techniques applied to sparse random graphs"
+url = "https://doi.org/10.1002/rsa.20089"
+kind = "theory"
+root = "Feige2005"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "friedman2008"
+family = 2
+order = 6
+authors = "Friedman"
+year = "2008"
+title = "A proof of Alon’s second eigenvalue conjecture and related problems"
+url = "https://doi.org/10.1090/memo/0910"
+kind = "theory"
+root = "Friedman2008"
+status = "todo"
+
+[[paper]]
+id = "oliveira2009"
+family = 2
+order = 7
+authors = "Oliveira"
+year = "2009"
+title = "Concentration of the adjacency matrix and of the Laplacian in random graphs with independent edges"
+url = "https://arxiv.org/abs/0911.0600"
+kind = "theory"
+root = "Oliveira2009"
+status = "todo"
+note = "A preprint, on arXiv only (0911.0600)."
+
+[[paper]]
+id = "benaych-georges2011"
+family = 2
+order = 8
+authors = "Benaych-Georges, Nadakuditi"
+year = "2011"
+title = "The eigenvalues and eigenvectors of finite, low rank perturbations of large random matrices"
+url = "https://doi.org/10.1016/j.aim.2011.02.007"
+kind = "theory"
+root = "BenaychGeorges2011"
+status = "todo"
+
+[[paper]]
+id = "chung2011"
+family = 2
+order = 9
+authors = "Chung, Radcliffe"
+year = "2011"
+title = "On the Spectra of General Random Graphs"
+url = "https://doi.org/10.37236/702"
+kind = "theory"
+root = "Chung2011"
+status = "todo"
+
+[[paper]]
+id = "yu2015"
+family = 2
+order = 10
 authors = "Yu, Wang, Samworth"
 year = "2015"
 title = "A useful variant of the Davis–Kahan theorem for statisticians"
@@ -94,9 +352,21 @@ root = "Yu2015"
 status = "todo"
 
 [[paper]]
+id = "bandeira2016"
+family = 2
+order = 11
+authors = "Bandeira, van Handel"
+year = "2016"
+title = "Sharp nonasymptotic bounds on the norm of random matrices with independent entries"
+url = "https://doi.org/10.1214/15-AOP1025"
+kind = "theory"
+root = "Bandeira2016"
+status = "todo"
+
+[[paper]]
 id = "le2017"
 family = 2
-order = 2
+order = 12
 authors = "Le, Levina, Vershynin"
 year = "2017"
 title = "Concentration and regularization of random graphs"
@@ -104,15 +374,28 @@ url = "https://doi.org/10.1002/rsa.20713"
 kind = "theory"
 root = "Le2017"
 status = "todo"
+starred = true
 
 # ---------------------------------------------------------------------------------------------
 # 3. Non-backtracking operators
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "bordenave2018"
+id = "angel2015"
 family = 3
 order = 1
+authors = "Angel, Friedman, Hoory"
+year = "2015"
+title = "The non-backtracking spectrum of the universal cover of a graph"
+url = "https://doi.org/10.1090/S0002-9947-2014-06255-7"
+kind = "theory"
+root = "Angel2015"
+status = "todo"
+
+[[paper]]
+id = "bordenave2018"
+family = 3
+order = 2
 authors = "Bordenave, Lelarge, Massoulié"
 year = "2018"
 title = "Nonbacktracking spectrum of random graphs: Community detection and nonregular Ramanujan graphs"
@@ -122,14 +405,63 @@ root = "Bordenave2018"
 status = "todo"
 starred = true
 
+[[paper]]
+id = "bordenave2020"
+family = 3
+order = 3
+authors = "Bordenave"
+year = "2020"
+title = "A new proof of Friedman's second eigenvalue theorem and its extension to random lifts"
+url = "https://doi.org/10.24033/asens.2450"
+kind = "theory"
+root = "Bordenave2020"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 4. Resistance and sparsification
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "spielman2011"
+id = "klein1993"
 family = 4
 order = 1
+authors = "Klein, Randić"
+year = "1993"
+title = "Resistance distance"
+url = "https://doi.org/10.1007/BF01164627"
+kind = "theory"
+root = "Klein1993"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "benczur1996"
+family = 4
+order = 2
+authors = "Benczúr, Karger"
+year = "1996"
+title = "Approximating s-t minimum cuts in Õ(n²) time"
+url = "https://doi.org/10.1145/237814.237827"
+kind = "theory+algorithm"
+root = "Benczur1996"
+status = "todo"
+
+[[paper]]
+id = "chandra1996"
+family = 4
+order = 3
+authors = "Chandra, Raghavan, Ruzzo, Smolensky, Tiwari"
+year = "1996"
+title = "The electrical resistance of a graph captures its commute and cover times"
+url = "https://doi.org/10.1007/BF01270385"
+kind = "theory"
+root = "Chandra1996"
+status = "todo"
+
+[[paper]]
+id = "spielman2011"
+family = 4
+order = 4
 authors = "Spielman, Srivastava"
 year = "2011"
 title = "Graph Sparsification by Effective Resistances"
@@ -137,3 +469,53 @@ url = "https://doi.org/10.1137/080734029"
 kind = "theory+algorithm"
 root = "Spielman2011"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "spielman2011-sparsification"
+family = 4
+order = 5
+authors = "Spielman, Teng"
+year = "2011"
+title = "Spectral Sparsification of Graphs"
+url = "https://doi.org/10.1137/08074489X"
+kind = "theory+algorithm"
+root = "Spielman2011Sparsification"
+status = "todo"
+
+[[paper]]
+id = "batson2012"
+family = 4
+order = 6
+authors = "Batson, Spielman, Srivastava"
+year = "2012"
+title = "Twice-Ramanujan Sparsifiers"
+url = "https://doi.org/10.1137/090772873"
+kind = "theory+algorithm"
+root = "Batson2012"
+status = "todo"
+
+[[paper]]
+id = "spielman2014"
+family = 4
+order = 7
+authors = "Spielman, Teng"
+year = "2014"
+title = "Nearly Linear Time Algorithms for Preconditioning and Solving Symmetric, Diagonally Dominant Linear Systems"
+url = "https://doi.org/10.1137/090771430"
+kind = "theory+algorithm"
+root = "Spielman2014"
+status = "todo"
+
+[[paper]]
+id = "von-luxburg2014"
+family = 4
+order = 8
+authors = "von Luxburg, Radl, Hein"
+year = "2014"
+title = "Hitting and Commute Times in Large Random Neighborhood Graphs"
+url = "https://www.jmlr.org/papers/v15/vonluxburg14a.html"
+kind = "theory"
+root = "VonLuxburg2014"
+status = "todo"
+note = "Journal of Machine Learning Research 15 (2014), 1751-1798."

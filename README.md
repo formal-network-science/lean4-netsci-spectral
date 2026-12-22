@@ -24,11 +24,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 2 | 0 | 0 | 0 | 2 |
-| [2. Perturbation and concentration](#2-perturbation-and-concentration) | 2 | 0 | 0 | 0 | 2 |
-| [3. Non-backtracking operators](#3-non-backtracking-operators) | 1 | 0 | 0 | 0 | 1 |
-| [4. Resistance and sparsification](#4-resistance-and-sparsification) | 1 | 0 | 0 | 0 | 1 |
-| **All** | **6** | **0** | **0** | **0** | **6** |
+| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 14 | 0 | 0 | 0 | 14 |
+| [2. Perturbation and concentration](#2-perturbation-and-concentration) | 12 | 0 | 0 | 0 | 12 |
+| [3. Non-backtracking operators](#3-non-backtracking-operators) | 3 | 0 | 0 | 0 | 3 |
+| [4. Resistance and sparsification](#4-resistance-and-sparsification) | 8 | 0 | 0 | 0 | 8 |
+| **All** | **37** | **0** | **0** | **0** | **37** |
 
 <!-- END catalog:summary -->
 
@@ -46,20 +46,51 @@ The starred papers (★) are a shorter route through the field.
 ### 1. Laplacians, cuts and expansion
 
 - [ ] ★ Fiedler (1973), [Algebraic connectivity of graphs](https://doi.org/10.21136/CMJ.1973.101168)
-- [ ] Lee, Oveis Gharan, Trevisan (2014), [Multiway Spectral Partitioning and Higher-Order Cheeger Inequalities](https://doi.org/10.1145/2665063)
+- [ ] Fiedler (1975), [A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory](https://doi.org/10.21136/CMJ.1975.101357)
+- [ ] ★ Alon, Milman (1985), [λ1, Isoperimetric inequalities for graphs, and superconcentrators](https://doi.org/10.1016/0095-8956(85)90092-9)
+- [ ] Alon (1986), [Eigenvalues and expanders](https://doi.org/10.1007/BF02579166)
+- [ ] ★ Lubotzky, Phillips, Sarnak (1988), [Ramanujan graphs](https://doi.org/10.1007/BF02126799)
+- [ ] Sinclair, Jerrum (1989), [Approximate counting, uniform generation and rapidly mixing Markov chains](https://doi.org/10.1016/0890-5401(89)90067-9)
+- [ ] Leighton, Rao (1999), [Multicommodity max-flow min-cut theorems and their use in designing approximation algorithms](https://doi.org/10.1145/331524.331526)
+- [ ] Hoory, Linial, Wigderson (2006), [Expander graphs and their applications](https://doi.org/10.1090/S0273-0979-06-01126-8)
+- [ ] Arora, Rao, Vazirani (2009), [Expander flows, geometric embeddings and graph partitioning](https://doi.org/10.1145/1502793.1502794)
+- [ ] Louis, Raghavendra, Tetali, Vempala (2012), [Many sparse cuts via higher eigenvalues](https://doi.org/10.1145/2213977.2214079)
+- [ ] Kwok, Lau, Lee, Oveis Gharan, Trevisan (2013), [Improved Cheeger's inequality: analysis of spectral partitioning algorithms through higher order spectral gap](https://doi.org/10.1145/2488608.2488611)
+- [ ] ★ Lee, Oveis Gharan, Trevisan (2014), [Multiway Spectral Partitioning and Higher-Order Cheeger Inequalities](https://doi.org/10.1145/2665063)
+- [ ] Marcus, Spielman, Srivastava (2015), [Interlacing families I: Bipartite Ramanujan graphs of all degrees](https://doi.org/10.4007/annals.2015.182.1.7)
+- [ ] Peng, Sun, Zanetti (2017), [Partitioning Well-Clustered Graphs: Spectral Clustering Works!](https://doi.org/10.1137/15M1047209)
 
 ### 2. Perturbation and concentration
 
+- [ ] ★ Füredi, Komlós (1981), [The eigenvalues of random symmetric matrices](https://doi.org/10.1007/BF02579329)
+- [ ] Alon, Kahale (1997), [A Spectral Technique for Coloring Random 3-Colorable Graphs](https://doi.org/10.1137/S0097539794270248)
+- [ ] Chung, Lu, Vu (2003), [Spectra of random graphs with given expected degrees](https://doi.org/10.1073/pnas.0937490100)
+- [ ] Krivelevich, Sudakov (2003), [The Largest Eigenvalue of Sparse Random Graphs](https://doi.org/10.1017/S0963548302005424)
+- [ ] ★ Feige, Ofek (2005), [Spectral techniques applied to sparse random graphs](https://doi.org/10.1002/rsa.20089)
+- [ ] Friedman (2008), [A proof of Alon’s second eigenvalue conjecture and related problems](https://doi.org/10.1090/memo/0910)
+- [ ] Oliveira (2009), [Concentration of the adjacency matrix and of the Laplacian in random graphs with independent edges](https://arxiv.org/abs/0911.0600)
+- [ ] Benaych-Georges, Nadakuditi (2011), [The eigenvalues and eigenvectors of finite, low rank perturbations of large random matrices](https://doi.org/10.1016/j.aim.2011.02.007)
+- [ ] Chung, Radcliffe (2011), [On the Spectra of General Random Graphs](https://doi.org/10.37236/702)
 - [ ] Yu, Wang, Samworth (2015), [A useful variant of the Davis–Kahan theorem for statisticians](https://doi.org/10.1093/biomet/asv008)
-- [ ] Le, Levina, Vershynin (2017), [Concentration and regularization of random graphs](https://doi.org/10.1002/rsa.20713)
+- [ ] Bandeira, van Handel (2016), [Sharp nonasymptotic bounds on the norm of random matrices with independent entries](https://doi.org/10.1214/15-AOP1025)
+- [ ] ★ Le, Levina, Vershynin (2017), [Concentration and regularization of random graphs](https://doi.org/10.1002/rsa.20713)
 
 ### 3. Non-backtracking operators
 
+- [ ] Angel, Friedman, Hoory (2015), [The non-backtracking spectrum of the universal cover of a graph](https://doi.org/10.1090/S0002-9947-2014-06255-7)
 - [ ] ★ Bordenave, Lelarge, Massoulié (2018), [Nonbacktracking spectrum of random graphs: Community detection and nonregular Ramanujan graphs](https://doi.org/10.1214/16-AOP1142)
+- [ ] Bordenave (2020), [A new proof of Friedman's second eigenvalue theorem and its extension to random lifts](https://doi.org/10.24033/asens.2450)
 
 ### 4. Resistance and sparsification
 
-- [ ] Spielman, Srivastava (2011), [Graph Sparsification by Effective Resistances](https://doi.org/10.1137/080734029)
+- [ ] ★ Klein, Randić (1993), [Resistance distance](https://doi.org/10.1007/BF01164627)
+- [ ] Benczúr, Karger (1996), [Approximating s-t minimum cuts in Õ(n²) time](https://doi.org/10.1145/237814.237827)
+- [ ] Chandra, Raghavan, Ruzzo, Smolensky, Tiwari (1996), [The electrical resistance of a graph captures its commute and cover times](https://doi.org/10.1007/BF01270385)
+- [ ] ★ Spielman, Srivastava (2011), [Graph Sparsification by Effective Resistances](https://doi.org/10.1137/080734029)
+- [ ] Spielman, Teng (2011), [Spectral Sparsification of Graphs](https://doi.org/10.1137/08074489X)
+- [ ] Batson, Spielman, Srivastava (2012), [Twice-Ramanujan Sparsifiers](https://doi.org/10.1137/090772873)
+- [ ] Spielman, Teng (2014), [Nearly Linear Time Algorithms for Preconditioning and Solving Symmetric, Diagonally Dominant Linear Systems](https://doi.org/10.1137/090771430)
+- [ ] von Luxburg, Radl, Hein (2014), [Hitting and Commute Times in Large Random Neighborhood Graphs](https://www.jmlr.org/papers/v15/vonluxburg14a.html)
 
 <!-- END catalog:papers -->
 
