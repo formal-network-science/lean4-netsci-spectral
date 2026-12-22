@@ -62,7 +62,8 @@ title = "Algebraic connectivity of graphs"
 url = "https://doi.org/10.21136/CMJ.1973.101168"
 kind = "theory"
 root = "Fiedler1973"
-status = "todo"
+status = "formalized"
+commit = "ba4c023817ef9b9a8e6021ead89b577588b3189e"
 starred = true
 
 [[paper]]

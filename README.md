@@ -24,11 +24,11 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 14 | 0 | 0 | 0 | 14 |
+| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 14 | 1 | 0 | 0 | 13 |
 | [2. Perturbation and concentration](#2-perturbation-and-concentration) | 12 | 0 | 0 | 0 | 12 |
 | [3. Non-backtracking operators](#3-non-backtracking-operators) | 3 | 0 | 0 | 0 | 3 |
 | [4. Resistance and sparsification](#4-resistance-and-sparsification) | 8 | 0 | 0 | 0 | 8 |
-| **All** | **37** | **0** | **0** | **0** | **37** |
+| **All** | **37** | **1** | **0** | **0** | **36** |
 
 <!-- END catalog:summary -->
 
@@ -45,7 +45,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Laplacians, cuts and expansion
 
-- [ ] ★ Fiedler (1973), [Algebraic connectivity of graphs](https://doi.org/10.21136/CMJ.1973.101168)
+- [x] ★ Fiedler (1973), [Algebraic connectivity of graphs](https://doi.org/10.21136/CMJ.1973.101168): [lean4-fiedler1973](https://github.com/formal-network-science/lean4-fiedler1973)
 - [ ] Fiedler (1975), [A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory](https://doi.org/10.21136/CMJ.1975.101357)
 - [ ] ★ Alon, Milman (1985), [λ1, Isoperimetric inequalities for graphs, and superconcentrators](https://doi.org/10.1016/0095-8956(85)90092-9)
 - [ ] Alon (1986), [Eigenvalues and expanders](https://doi.org/10.1007/BF02579166)
