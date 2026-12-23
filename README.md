@@ -25,12 +25,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 45 | 1 | 0 | 0 | 44 |
+| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 54 | 1 | 0 | 0 | 53 |
 | [2. Perturbation and concentration](#2-perturbation-and-concentration) | 20 | 0 | 0 | 0 | 20 |
 | [3. Non-backtracking operators](#3-non-backtracking-operators) | 9 | 0 | 0 | 0 | 9 |
 | [4. Resistance and sparsification](#4-resistance-and-sparsification) | 12 | 0 | 0 | 0 | 12 |
-| [5. Random walks and mixing times](#5-random-walks-and-mixing-times) | 35 | 0 | 0 | 0 | 35 |
-| **All** | **121** | **1** | **0** | **0** | **120** |
+| [5. Random walks and mixing times](#5-random-walks-and-mixing-times) | 56 | 0 | 0 | 0 | 56 |
+| **All** | **151** | **1** | **0** | **0** | **150** |
 
 <!-- END catalog:summary -->
 
@@ -51,14 +51,21 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Donath, Hoffman (1973), [Lower Bounds for the Partitioning of Graphs](https://doi.org/10.1147/rd.175.0420)
 - [ ] Fiedler (1975), [A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory](https://doi.org/10.21136/CMJ.1975.101357)
 - [ ] Fiedler (1975), [Eigenvectors of acyclic matrices](https://doi.org/10.21136/cmj.1975.101356)
+- [ ] Gross (1977), [Every connected regular graph of even degree is a Schreier coset graph](https://doi.org/10.1016/0095-8956(77)90068-5)
 - [ ] Bassalygo (1981), [Asymptotically optimal switching circuits](https://www.mathnet.ru/eng/ppi1410)
+- [ ] Margulis (1982), [Explicit constructions of graphs without short cycles and low density codes](https://doi.org/10.1007/bf02579283)
 - [ ] Dodziuk (1984), [Difference equations, isoperimetric inequality and transience of certain random walks](https://doi.org/10.1090/S0002-9947-1984-0743744-X)
+- [ ] Tanner (1984), [Explicit Concentrators from Generalized N-Gons](https://doi.org/10.1137/0605030)
 - [ ] ★ Alon, Milman (1985), [λ1, Isoperimetric inequalities for graphs, and superconcentrators](https://doi.org/10.1016/0095-8956(85)90092-9)
 - [ ] Alon (1986), [Eigenvalues and expanders](https://doi.org/10.1007/BF02579166)
 - [ ] Alon (1986), [Eigenvalues, geometric expanders, sorting in rounds, and Ramsey theory](https://doi.org/10.1007/bf02579382)
+- [ ] Buck (1986), [Expanders and diffusers](https://doi.org/10.1137/0607032)
+- [ ] Ajtai, Komlós, Szemerédi (1987), [Deterministic simulation in LOGSPACE](https://doi.org/10.1145/28395.28410)
 - [ ] ★ Lubotzky, Phillips, Sarnak (1988), [Ramanujan graphs](https://doi.org/10.1007/BF02126799)
 - [ ] Lawler, Sokal (1988), [Bounds on the L² spectrum for Markov chains and Markov processes: a generalization of Cheeger’s inequality](https://doi.org/10.1090/S0002-9947-1988-0930082-9)
 - [ ] Alon, Chung (1988), [Explicit construction of linear sized tolerant networks](https://doi.org/10.1016/0012-365x(88)90189-6)
+- [ ] Mihail (1989), [Conductance and convergence of Markov chains-a combinatorial treatment of expanders](https://doi.org/10.1109/sfcs.1989.63529)
+- [ ] Thomason (1989), [Dense expanders and pseudo-random bipartite graphs](https://doi.org/10.1016/0012-365x(89)90101-5)
 - [ ] Nilli (1991), [On the second eigenvalue of a graph](https://doi.org/10.1016/0012-365X(91)90112-F)
 - [ ] Alon, Roichman (1994), [Random Cayley graphs and expanders](https://doi.org/10.1002/rsa.3240050203)
 - [ ] Alon, Feige, Wigderson, Zuckerman (1995), [Derandomized graph products](https://doi.org/10.1007/bf01277956)
@@ -70,6 +77,8 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Leighton, Rao (1999), [Multicommodity max-flow min-cut theorems and their use in designing approximation algorithms](https://doi.org/10.1145/331524.331526)
 - [ ] Alon, Lubotzky, Wigderson (2001), [Semi-direct product in groups and zig-zag product in graphs: connections and applications](https://doi.org/10.1109/sfcs.2001.959939)
 - [ ] Capalbo, Reingold, Vadhan, Wigderson (2002), [Randomness conductors and constant-degree lossless expanders](https://doi.org/10.1145/509907.510003)
+- [ ] Meshulam, Wigderson (2002), [Expanders from symmetric codes](https://doi.org/10.1145/510002.510004)
+- [ ] Rozenman, Shalev, Wigderson (2004), [A new family of Cayley expanders (?)](https://doi.org/10.1145/1007352.1007423)
 - [ ] Estrada, Rodríguez-Velázquez (2005), [Spectral measures of bipartivity in complex networks](https://doi.org/10.1103/PhysRevE.72.046105)
 - [ ] Lee (2005), [On distance scales, embeddings, and efficient relaxations of the cut cone](https://homes.cs.washington.edu/~jrl/papers/pdf/soda05-full.pdf)
 - [ ] Hoory, Linial, Wigderson (2006), [Expander graphs and their applications](https://doi.org/10.1090/S0273-0979-06-01126-8)
@@ -145,27 +154,48 @@ The starred papers (★) are a shorter route through the field.
 
 ### 5. Random walks and mixing times
 
+- [ ] Kesten (1959), [Symmetric random walks on groups](https://doi.org/10.1090/s0002-9947-1959-0109367-6)
+- [ ] Nash-Williams (1959), [Random walk and electric currents in networks](https://doi.org/10.1017/s0305004100033879)
 - [ ] Göbel, Jagers (1974), [Random walks on graphs](https://doi.org/10.1016/0304-4149(74)90001-5)
 - [ ] Aleliunas, Karp, Lipton, Lovász, Rackoff (1979), [Random walks, universal traversal sequences, and the complexity of maze problems](https://doi.org/10.1109/sfcs.1979.34)
 - [ ] Aldous (1983), [Random walks on finite groups and rapidly mixing markov chains](https://doi.org/10.1007/bfb0068322)
 - [ ] Aldous (1983), [On the time taken by random walks on finite groups to visit every state](https://doi.org/10.1007/bf00535260)
+- [ ] Thomas, Yin (1986), [Approach to equilibrium for random walks on graphs and for stochastic infinite particle processes](https://doi.org/10.1063/1.527310)
 - [ ] Aldous (1987), [On the Markov chain simulation method for uniform combinatorial distributions and simulated annealing](https://doi.org/10.1017/s0269964800000267)
 - [ ] ★ Sinclair, Jerrum (1989), [Approximate counting, uniform generation and rapidly mixing Markov chains](https://doi.org/10.1016/0890-5401(89)90067-9)
 - [ ] ★ Jerrum, Sinclair (1989), [Approximating the permanent](https://doi.org/10.1137/0218077)
 - [ ] Kahn, Linial, Nisan, Saks (1989), [On the cover time of random walks on graphs](https://doi.org/10.1007/bf01048274)
+- [ ] Broder (1989), [Generating random spanning trees](https://doi.org/10.1109/sfcs.1989.63516)
+- [ ] Broder, Karlin (1989), [Bounds on the cover time](https://doi.org/10.1007/bf01048273)
 - [ ] Lovász, Simonovits (1990), [The mixing rate of Markov chains, an isoperimetric inequality, and computing the volume](https://doi.org/10.1109/fscs.1990.89553)
+- [ ] Aldous (1990), [The Random Walk Construction of Uniform Spanning Trees and Uniform Labelled Trees](https://doi.org/10.1137/0403039)
+- [ ] Diaconis, Fill (1990), [Strong stationary times via a new form of duality](https://doi.org/10.1214/aop/1176990628)
+- [ ] Rubinfeld (1990), [The cover time of a regular expander is O(n log n)](https://doi.org/10.1016/0020-0190(90)90173-u)
+- [ ] ★ Diaconis, Stroock (1991), [Geometric bounds for eigenvalues of Markov chains](https://doi.org/10.1214/aoap/1177005980)
+- [ ] Tetali (1991), [Random walks and the effective resistance of networks](https://doi.org/10.1007/bf01046996)
 - [ ] Sinclair (1992), [Improved bounds for mixing rates of Markov chains and multicommodity flow](https://doi.org/10.1017/s0963548300000390)
 - [ ] Zuckerman (1992), [A technique for lower bounding the cover time](https://doi.org/10.1137/0405007)
+- [ ] Diaconis, Saloff-Coste (1993), [Comparison Theorems for Reversible Markov Chains](https://doi.org/10.1214/aoap/1177005359)
 - [ ] Jerrum (1995), [A very simple algorithm for estimating the number of k-colorings of a low-degree graph](https://doi.org/10.1002/rsa.3240070205)
+- [ ] Feige (1995), [A tight lower bound on the cover time for random walks on graphs](https://doi.org/10.1002/rsa.3240060406)
+- [ ] Feige (1995), [A tight upper bound on the cover time for random walks on graphs](https://doi.org/10.1002/rsa.3240060106)
 - [ ] Lovász (1996), [Random Walks on Graphs: A Survey](http://www.cs.yale.edu/publications/techreports/tr1029.pdf)
+- [ ] Bubley, Dyer (1997), [Path coupling: A technique for proving rapid mixing in Markov chains](https://doi.org/10.1109/sfcs.1997.646111)
+- [ ] Gillman (1998), [A Chernoff Bound for Random Walks on Expander Graphs](https://doi.org/10.1137/s0097539794268765)
+- [ ] Vigoda (2000), [Improved bounds for sampling colorings](https://doi.org/10.1063/1.533196)
+- [ ] Dyer, Frieze (2003), [Randomly coloring graphs with lower bounds on girth and maximum degree](https://doi.org/10.1002/rsa.10087)
+- [ ] Gkantsidis, Mihail, Saberi (2003), [Conductance and congestion in power law graphs](https://doi.org/10.1145/885651.781046)
 - [ ] Boyd, Diaconis, Xiao (2004), [Fastest Mixing Markov Chain on a Graph](https://doi.org/10.1137/s0036144503423264)
 - [ ] Berger, Kenyon, Mossel, Peres (2005), [Glauber dynamics on trees and hyperbolic graphs](https://doi.org/10.1007/s00440-004-0369-4)
 - [ ] Morris, Peres (2005), [Evolving sets, mixing and heat kernel bounds](https://doi.org/10.1007/s00440-005-0434-7)
 - [ ] Roch (2005), [Bounding Fastest Mixing](https://doi.org/10.1214/ecp.v10-1169)
+- [ ] Cooper, Frieze (2005), [The Cover Time of Random Regular Graphs](https://doi.org/10.1137/s0895480103428478)
+- [ ] Weitz (2006), [Counting independent sets up to the tree threshold](https://doi.org/10.1145/1132516.1132538)
 - [ ] Alon, Benjamini, Lubetzky, Sodin (2007), [Non-Backtracking Random Walks Mix Faster](https://doi.org/10.1142/s0219199707002551)
 - [ ] Martinelli, Sinclair, Weitz (2007), [Fast mixing for independent sets, colorings, and other models on trees](https://doi.org/10.1002/rsa.20132)
 - [ ] Fountoulakis, Reed (2008), [The evolution of the mixing rate of a simple random walk on the giant component of a random graph](https://doi.org/10.1002/rsa.20210)
 - [ ] Nachmias, Peres (2008), [Critical random graphs: Diameter and mixing time](https://doi.org/10.1214/07-aop358)
+- [ ] Cooper, Frieze (2008), [The cover time of the giant component of a random graph](https://doi.org/10.1002/rsa.20201)
 - [ ] Boyd, Diaconis, Parrilo, Xiao (2009), [Fastest Mixing Markov Chain on Graphs with Symmetries](https://doi.org/10.1137/070689413)
 - [ ] Cooper, Frieze, Radzik (2009), [Multiple Random Walks in Random Regular Graphs](https://doi.org/10.1137/080729542)
 - [ ] Levin, Luczak, Peres (2010), [Glauber dynamics for the mean-field Ising model: cut-off, critical power law, and metastability](https://doi.org/10.1007/s00440-008-0189-z)
