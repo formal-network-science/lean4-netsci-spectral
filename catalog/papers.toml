@@ -1,6 +1,6 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family: Laplacians, cuts
-# and expansion, the perturbation and concentration of spectra, non-backtracking operators, and
-# effective resistances and sparsification.
+# and expansion, the perturbation and concentration of spectra, non-backtracking operators,
+# effective resistances and sparsification, and random walks and their mixing times.
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -48,6 +48,10 @@ title = "Non-backtracking operators"
 id = 4
 title = "Resistance and sparsification"
 
+[[family]]
+id = 5
+title = "Random walks and mixing times"
+
 # ---------------------------------------------------------------------------------------------
 # 1. Laplacians, cuts and expansion
 # ---------------------------------------------------------------------------------------------
@@ -91,9 +95,34 @@ root = "Fiedler1975"
 status = "todo"
 
 [[paper]]
-id = "dodziuk1984"
+id = "fiedler1975-eigenvectors"
 family = 1
 order = 4
+authors = "Fiedler"
+year = "1975"
+title = "Eigenvectors of acyclic matrices"
+url = "https://doi.org/10.21136/cmj.1975.101356"
+kind = "theory"
+root = "Fiedler1975Eigenvectors"
+status = "todo"
+
+[[paper]]
+id = "bassalygo1981"
+family = 1
+order = 5
+authors = "Bassalygo"
+year = "1981"
+title = "Asymptotically optimal switching circuits"
+url = "https://www.mathnet.ru/eng/ppi1410"
+kind = "theory"
+root = "Bassalygo1981"
+status = "todo"
+note = "Problems of Information Transmission 17 (1981), 206-211; the Russian original is Problemy Peredachi Informatsii 17(3), 81-88."
+
+[[paper]]
+id = "dodziuk1984"
+family = 1
+order = 6
 authors = "Dodziuk"
 year = "1984"
 title = "Difference equations, isoperimetric inequality and transience of certain random walks"
@@ -105,7 +134,7 @@ status = "todo"
 [[paper]]
 id = "alon1985"
 family = 1
-order = 5
+order = 7
 authors = "Alon, Milman"
 year = "1985"
 title = "λ1, Isoperimetric inequalities for graphs, and superconcentrators"
@@ -118,7 +147,7 @@ starred = true
 [[paper]]
 id = "alon1986"
 family = 1
-order = 6
+order = 8
 authors = "Alon"
 year = "1986"
 title = "Eigenvalues and expanders"
@@ -128,9 +157,21 @@ root = "Alon1986"
 status = "todo"
 
 [[paper]]
+id = "alon1986-eigenvalues"
+family = 1
+order = 9
+authors = "Alon"
+year = "1986"
+title = "Eigenvalues, geometric expanders, sorting in rounds, and Ramsey theory"
+url = "https://doi.org/10.1007/bf02579382"
+kind = "theory"
+root = "Alon1986Eigenvalues"
+status = "todo"
+
+[[paper]]
 id = "lubotzky1988"
 family = 1
-order = 7
+order = 10
 authors = "Lubotzky, Phillips, Sarnak"
 year = "1988"
 title = "Ramanujan graphs"
@@ -143,7 +184,7 @@ starred = true
 [[paper]]
 id = "lawler1988"
 family = 1
-order = 8
+order = 11
 authors = "Lawler, Sokal"
 year = "1988"
 title = "Bounds on the L² spectrum for Markov chains and Markov processes: a generalization of Cheeger’s inequality"
@@ -153,21 +194,21 @@ root = "Lawler1988"
 status = "todo"
 
 [[paper]]
-id = "sinclair1989"
+id = "alon1988"
 family = 1
-order = 9
-authors = "Sinclair, Jerrum"
-year = "1989"
-title = "Approximate counting, uniform generation and rapidly mixing Markov chains"
-url = "https://doi.org/10.1016/0890-5401(89)90067-9"
+order = 12
+authors = "Alon, Chung"
+year = "1988"
+title = "Explicit construction of linear sized tolerant networks"
+url = "https://doi.org/10.1016/0012-365x(88)90189-6"
 kind = "theory"
-root = "Sinclair1989"
+root = "Alon1988"
 status = "todo"
 
 [[paper]]
 id = "nilli1991"
 family = 1
-order = 10
+order = 13
 authors = "Nilli"
 year = "1991"
 title = "On the second eigenvalue of a graph"
@@ -177,9 +218,95 @@ root = "Nilli1991"
 status = "todo"
 
 [[paper]]
+id = "alon1994"
+family = 1
+order = 14
+authors = "Alon, Roichman"
+year = "1994"
+title = "Random Cayley graphs and expanders"
+url = "https://doi.org/10.1002/rsa.3240050203"
+kind = "theory"
+root = "Alon1994"
+status = "todo"
+
+[[paper]]
+id = "alon1995"
+family = 1
+order = 15
+authors = "Alon, Feige, Wigderson, Zuckerman"
+year = "1995"
+title = "Derandomized graph products"
+url = "https://doi.org/10.1007/bf01277956"
+kind = "theory"
+root = "Alon1995"
+status = "todo"
+
+[[paper]]
+id = "linial1995"
+family = 1
+order = 16
+authors = "Linial, London, Rabinovich"
+year = "1995"
+title = "The geometry of graphs and some of its algorithmic applications"
+url = "https://doi.org/10.1007/bf01200757"
+kind = "theory+algorithm"
+root = "Linial1995"
+status = "todo"
+
+[[paper]]
+id = "chung1996"
+family = 1
+order = 17
+authors = "Chung"
+year = "1996"
+title = "Laplacians of graphs and Cheeger's inequalities"
+url = "https://fanchung.ucsd.edu/wp/cheeger.pdf"
+kind = "theory"
+root = "Chung1996"
+status = "todo"
+note = "In Combinatorics, Paul Erdős is Eighty, Volume 2, Bolyai Society Mathematical Studies 2 (1996), pp. 157-172."
+
+[[paper]]
+id = "alon1997-edge"
+family = 1
+order = 18
+authors = "Alon"
+year = "1997"
+title = "On the Edge-Expansion of Graphs"
+url = "https://doi.org/10.1017/s096354839700299x"
+kind = "theory"
+root = "Alon1997Edge"
+status = "todo"
+
+[[paper]]
+id = "alon1998-approximating"
+family = 1
+order = 19
+authors = "Alon, Kahale"
+year = "1998"
+title = "Approximating the independence number via the ϑ-function"
+url = "https://doi.org/10.1007/bf01581168"
+kind = "theory+algorithm"
+root = "Alon1998Approximating"
+status = "todo"
+
+[[paper]]
+id = "charikar1998"
+family = 1
+order = 20
+authors = "Charikar, Chekuri, Goel, Guha"
+year = "1998"
+title = "Rounding via trees: deterministic approximation algorithms for group Steiner trees and k-median"
+url = "https://doi.org/10.1145/276698.276719"
+kind = "theory+algorithm"
+root = "Charikar1998"
+status = "todo"
+note = "In the 30th Annual ACM Symposium on Theory of Computing (STOC 1998), pp. 114-123."
+
+[[paper]]
 id = "leighton1999"
 family = 1
-order = 11
+order = 21
 authors = "Leighton, Rao"
 year = "1999"
 title = "Multicommodity max-flow min-cut theorems and their use in designing approximation algorithms"
@@ -189,9 +316,60 @@ root = "Leighton1999"
 status = "todo"
 
 [[paper]]
+id = "alon2001"
+family = 1
+order = 22
+authors = "Alon, Lubotzky, Wigderson"
+year = "2001"
+title = "Semi-direct product in groups and zig-zag product in graphs: connections and applications"
+url = "https://doi.org/10.1109/sfcs.2001.959939"
+kind = "theory"
+root = "Alon2001"
+status = "todo"
+note = "In the 42nd IEEE Symposium on Foundations of Computer Science (FOCS 2001), pp. 630-637."
+
+[[paper]]
+id = "capalbo2002"
+family = 1
+order = 23
+authors = "Capalbo, Reingold, Vadhan, Wigderson"
+year = "2002"
+title = "Randomness conductors and constant-degree lossless expanders"
+url = "https://doi.org/10.1145/509907.510003"
+kind = "theory"
+root = "Capalbo2002"
+status = "todo"
+note = "In the 34th Annual ACM Symposium on Theory of Computing (STOC 2002), pp. 659-668."
+
+[[paper]]
+id = "estrada2005-bipartivity"
+family = 1
+order = 24
+authors = "Estrada, Rodríguez-Velázquez"
+year = "2005"
+title = "Spectral measures of bipartivity in complex networks"
+url = "https://doi.org/10.1103/PhysRevE.72.046105"
+kind = "theory+method"
+root = "Estrada2005Bipartivity"
+status = "todo"
+
+[[paper]]
+id = "lee2005"
+family = 1
+order = 25
+authors = "Lee"
+year = "2005"
+title = "On distance scales, embeddings, and efficient relaxations of the cut cone"
+url = "https://homes.cs.washington.edu/~jrl/papers/pdf/soda05-full.pdf"
+kind = "theory+algorithm"
+root = "Lee2005"
+status = "todo"
+note = "In the 16th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2005), pp. 92-101."
+
+[[paper]]
 id = "hoory2006"
 family = 1
-order = 12
+order = 26
 authors = "Hoory, Linial, Wigderson"
 year = "2006"
 title = "Expander graphs and their applications"
@@ -201,9 +379,46 @@ root = "Hoory2006"
 status = "todo"
 
 [[paper]]
+id = "spielman2007"
+family = 1
+order = 27
+authors = "Spielman, Teng"
+year = "2007"
+title = "Spectral partitioning works: Planar graphs and finite element meshes"
+url = "https://doi.org/10.1016/j.laa.2006.07.020"
+kind = "theory"
+root = "Spielman2007"
+status = "todo"
+
+[[paper]]
+id = "christofides2008"
+family = 1
+order = 28
+authors = "Christofides, Markström"
+year = "2008"
+title = "Expansion properties of random Cayley graphs and vertex transitive graphs via matrix martingales"
+url = "https://doi.org/10.1002/rsa.20177"
+kind = "theory"
+root = "Christofides2008"
+status = "todo"
+
+[[paper]]
+id = "orecchia2008"
+family = 1
+order = 29
+authors = "Orecchia, Schulman, Vazirani, Vishnoi"
+year = "2008"
+title = "On partitioning graphs via single commodity flows"
+url = "https://doi.org/10.1145/1374376.1374442"
+kind = "theory+algorithm"
+root = "Orecchia2008"
+status = "todo"
+note = "In the 40th Annual ACM Symposium on Theory of Computing (STOC 2008), pp. 461-470."
+
+[[paper]]
 id = "arora2009"
 family = 1
-order = 13
+order = 30
 authors = "Arora, Rao, Vazirani"
 year = "2009"
 title = "Expander flows, geometric embeddings and graph partitioning"
@@ -213,9 +428,21 @@ root = "Arora2009"
 status = "todo"
 
 [[paper]]
+id = "khandekar2009"
+family = 1
+order = 31
+authors = "Khandekar, Rao, Vazirani"
+year = "2009"
+title = "Graph partitioning using single commodity flows"
+url = "https://doi.org/10.1145/1538902.1538903"
+kind = "theory+algorithm"
+root = "Khandekar2009"
+status = "todo"
+
+[[paper]]
 id = "louis2012"
 family = 1
-order = 14
+order = 32
 authors = "Louis, Raghavendra, Tetali, Vempala"
 year = "2012"
 title = "Many sparse cuts via higher eigenvalues"
@@ -227,7 +454,7 @@ status = "todo"
 [[paper]]
 id = "kwok2013"
 family = 1
-order = 15
+order = 33
 authors = "Kwok, Lau, Lee, Oveis Gharan, Trevisan"
 year = "2013"
 title = "Improved Cheeger's inequality: analysis of spectral partitioning algorithms through higher order spectral gap"
@@ -239,7 +466,7 @@ status = "todo"
 [[paper]]
 id = "lee2014"
 family = 1
-order = 16
+order = 34
 authors = "Lee, Oveis Gharan, Trevisan"
 year = "2014"
 title = "Multiway Spectral Partitioning and Higher-Order Cheeger Inequalities"
@@ -250,9 +477,22 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "makarychev2014"
+family = 1
+order = 35
+authors = "Makarychev, Makarychev, Vijayaraghavan"
+year = "2014"
+title = "Constant factor approximation for balanced cut in the PIE model"
+url = "https://doi.org/10.1145/2591796.2591841"
+kind = "theory+algorithm"
+root = "Makarychev2014"
+status = "todo"
+note = "In the 46th Annual ACM Symposium on Theory of Computing (STOC 2014), pp. 41-49."
+
+[[paper]]
 id = "marcus2015"
 family = 1
-order = 17
+order = 36
 authors = "Marcus, Spielman, Srivastava"
 year = "2015"
 title = "Interlacing families I: Bipartite Ramanujan graphs of all degrees"
@@ -264,13 +504,114 @@ status = "todo"
 [[paper]]
 id = "peng2017"
 family = 1
-order = 18
+order = 37
 authors = "Peng, Sun, Zanetti"
 year = "2017"
 title = "Partitioning Well-Clustered Graphs: Spectral Clustering Works!"
 url = "https://doi.org/10.1137/15M1047209"
 kind = "theory+algorithm"
 root = "Peng2017"
+status = "todo"
+
+[[paper]]
+id = "mohanty2020"
+family = 1
+order = 38
+authors = "Mohanty, O'Donnell, Paredes"
+year = "2020"
+title = "Explicit near-Ramanujan graphs of every degree"
+url = "https://doi.org/10.1145/3357713.3384231"
+kind = "theory"
+root = "Mohanty2020"
+status = "todo"
+note = "In the 52nd Annual ACM SIGACT Symposium on Theory of Computing (STOC 2020), pp. 510-523."
+
+[[paper]]
+id = "odonnell2020"
+family = 1
+order = 39
+authors = "O'Donnell, Wu"
+year = "2020"
+title = "Explicit near-fully X-Ramanujan graphs"
+url = "https://doi.org/10.1109/focs46700.2020.00101"
+kind = "theory"
+root = "Odonnell2020"
+status = "todo"
+note = "In the 2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS 2020), pp. 1045-1056."
+
+[[paper]]
+id = "alon2021"
+family = 1
+order = 40
+authors = "Alon"
+year = "2021"
+title = "Explicit Expanders of Every Degree and Size"
+url = "https://doi.org/10.1007/s00493-020-4429-x"
+kind = "theory"
+root = "Alon2021"
+status = "todo"
+
+[[paper]]
+id = "kwok2022"
+family = 1
+order = 41
+authors = "Kwok, Lau, Tung"
+year = "2022"
+title = "Cheeger Inequalities for Vertex Expansion and Reweighted Eigenvalues"
+url = "https://doi.org/10.1109/focs54457.2022.00042"
+kind = "theory"
+root = "Kwok2022"
+status = "todo"
+note = "In the 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS 2022), pp. 366-377."
+
+[[paper]]
+id = "lau2023"
+family = 1
+order = 42
+authors = "Lau, Tung, Wang"
+year = "2023"
+title = "Cheeger Inequalities for Directed Graphs and Hypergraphs using Reweighted Eigenvalues"
+url = "https://doi.org/10.1145/3564246.3585139"
+kind = "theory"
+root = "Lau2023"
+status = "todo"
+note = "In the 55th Annual ACM Symposium on Theory of Computing (STOC 2023), pp. 1834-1847."
+
+[[paper]]
+id = "elden2024"
+family = 1
+order = 43
+authors = "Eldén"
+year = "2024"
+title = "Multiway Spectral Graph Partitioning: Cut Functions, Cheeger Inequalities, and a Simple Algorithm"
+url = "https://doi.org/10.1137/23m1551936"
+kind = "theory+method"
+root = "Elden2024"
+status = "todo"
+
+[[paper]]
+id = "makarychev2024"
+family = 1
+order = 44
+authors = "Makarychev, Makarychev, Shan, Vijayaraghavan"
+year = "2024"
+title = "Higher-Order Cheeger Inequality for Partitioning with Buffers"
+url = "https://doi.org/10.1137/1.9781611977912.80"
+kind = "theory"
+root = "Makarychev2024"
+status = "todo"
+note = "In the 2024 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2024), pp. 2236-2274."
+
+[[paper]]
+id = "huang2026"
+family = 1
+order = 45
+authors = "Huang, Gleich"
+year = "2026"
+title = "A Cheeger Inequality for Size-Specific Conductance"
+url = "https://doi.org/10.1016/j.disc.2026.115298"
+kind = "theory"
+root = "Huang2026"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -290,9 +631,21 @@ root = "Friedman1989"
 status = "todo"
 
 [[paper]]
-id = "alon1997"
+id = "friedman1991"
 family = 2
 order = 2
+authors = "Friedman"
+year = "1991"
+title = "On the second eigenvalue and random walks in random d-regular graphs"
+url = "https://doi.org/10.1007/bf01275669"
+kind = "theory"
+root = "Friedman1991"
+status = "todo"
+
+[[paper]]
+id = "alon1997"
+family = 2
+order = 3
 authors = "Alon, Kahale"
 year = "1997"
 title = "A Spectral Technique for Coloring Random 3-Colorable Graphs"
@@ -304,7 +657,7 @@ status = "todo"
 [[paper]]
 id = "chung2003"
 family = 2
-order = 3
+order = 4
 authors = "Chung, Lu, Vu"
 year = "2003"
 title = "Spectra of random graphs with given expected degrees"
@@ -316,7 +669,7 @@ status = "todo"
 [[paper]]
 id = "krivelevich2003"
 family = 2
-order = 4
+order = 5
 authors = "Krivelevich, Sudakov"
 year = "2003"
 title = "The Largest Eigenvalue of Sparse Random Graphs"
@@ -328,7 +681,7 @@ status = "todo"
 [[paper]]
 id = "feige2005"
 family = 2
-order = 5
+order = 6
 authors = "Feige, Ofek"
 year = "2005"
 title = "Spectral techniques applied to sparse random graphs"
@@ -341,7 +694,7 @@ starred = true
 [[paper]]
 id = "friedman2008"
 family = 2
-order = 6
+order = 7
 authors = "Friedman"
 year = "2008"
 title = "A proof of Alon’s second eigenvalue conjecture and related problems"
@@ -353,7 +706,7 @@ status = "todo"
 [[paper]]
 id = "oliveira2009"
 family = 2
-order = 7
+order = 8
 authors = "Oliveira"
 year = "2009"
 title = "Concentration of the adjacency matrix and of the Laplacian in random graphs with independent edges"
@@ -366,7 +719,7 @@ note = "A preprint, on arXiv only (0911.0600)."
 [[paper]]
 id = "chung2011"
 family = 2
-order = 8
+order = 9
 authors = "Chung, Radcliffe"
 year = "2011"
 title = "On the Spectra of General Random Graphs"
@@ -376,9 +729,22 @@ root = "Chung2011"
 status = "todo"
 
 [[paper]]
+id = "friedman2014"
+family = 2
+order = 10
+authors = "Friedman, Kohler"
+year = "2014"
+title = "The relativized second eigenvalue conjecture of Alon"
+url = "https://arxiv.org/abs/1403.3462"
+kind = "theory"
+root = "Friedman2014"
+status = "todo"
+note = "A preprint, on arXiv only (1403.3462)."
+
+[[paper]]
 id = "le2017"
 family = 2
-order = 9
+order = 11
 authors = "Le, Levina, Vershynin"
 year = "2017"
 title = "Concentration and regularization of random graphs"
@@ -387,6 +753,115 @@ kind = "theory"
 root = "Le2017"
 status = "todo"
 starred = true
+
+[[paper]]
+id = "benaych-georges2020"
+family = 2
+order = 12
+authors = "Benaych-Georges, Bordenave, Knowles"
+year = "2020"
+title = "Spectral radii of sparse random matrices"
+url = "https://doi.org/10.1214/19-aihp1033"
+kind = "theory"
+root = "BenaychGeorges2020"
+status = "todo"
+
+[[paper]]
+id = "alt2021"
+family = 2
+order = 13
+authors = "Alt, Ducatez, Knowles"
+year = "2021"
+title = "Extremal eigenvalues of critical Erdős–Rényi graphs"
+url = "https://doi.org/10.1214/20-aop1483"
+kind = "theory"
+root = "Alt2021"
+status = "todo"
+
+[[paper]]
+id = "brito2022"
+family = 2
+order = 14
+authors = "Brito, Dumitriu, Harris"
+year = "2022"
+title = "Spectral gap in random bipartite biregular graphs and applications"
+url = "https://doi.org/10.1017/s0963548321000249"
+kind = "theory"
+root = "Brito2022"
+status = "todo"
+
+[[paper]]
+id = "sarid2023"
+family = 2
+order = 15
+authors = "Sarid"
+year = "2023"
+title = "The spectral gap of random regular graphs"
+url = "https://doi.org/10.1002/rsa.21150"
+kind = "theory"
+root = "Sarid2023"
+status = "todo"
+
+[[paper]]
+id = "zhu2023"
+family = 2
+order = 16
+authors = "Zhu"
+year = "2023"
+title = "On the Second Eigenvalue of Random Bipartite Biregular Graphs"
+url = "https://doi.org/10.1007/s10959-022-01190-0"
+kind = "theory"
+root = "Zhu2023"
+status = "todo"
+
+[[paper]]
+id = "he2024-gap"
+family = 2
+order = 17
+authors = "He"
+year = "2024"
+title = "Spectral Gap and Edge Universality of Dense Random Regular Graphs"
+url = "https://doi.org/10.1007/s00220-024-05063-x"
+kind = "theory"
+root = "He2024Gap"
+status = "todo"
+
+[[paper]]
+id = "huang2024-edge"
+family = 2
+order = 18
+authors = "Huang, McKenzie, Yau"
+year = "2024"
+title = "Ramanujan Property and Edge Universality of Random Regular Graphs"
+url = "https://arxiv.org/abs/2412.20263"
+kind = "theory"
+root = "Huang2024Edge"
+status = "todo"
+note = "A preprint, on arXiv only (2412.20263)."
+
+[[paper]]
+id = "huang2024"
+family = 2
+order = 19
+authors = "Huang, Yau"
+year = "2024"
+title = "Spectrum of random d-regular graphs up to the edge"
+url = "https://doi.org/10.1002/cpa.22176"
+kind = "theory"
+root = "Huang2024"
+status = "todo"
+
+[[paper]]
+id = "chen2026-convergence"
+family = 2
+order = 20
+authors = "Chen, Garza-Vargas, Tropp, van Handel"
+year = "2026"
+title = "A new approach to strong convergence"
+url = "https://doi.org/10.4007/annals.2026.203.2.4"
+kind = "theory"
+root = "Chen2026Convergence"
+status = "todo"
 
 # ---------------------------------------------------------------------------------------------
 # 3. Non-backtracking operators
@@ -463,6 +938,43 @@ title = "A new proof of Friedman's second eigenvalue theorem and its extension t
 url = "https://doi.org/10.24033/asens.2450"
 kind = "theory"
 root = "Bordenave2020"
+status = "todo"
+
+[[paper]]
+id = "stephan2022-weighted"
+family = 3
+order = 7
+authors = "Stephan, Massoulié"
+year = "2022"
+title = "Non-backtracking spectra of weighted inhomogeneous random graphs"
+url = "https://doi.org/10.4171/msl/34"
+kind = "theory"
+root = "Stephan2022Weighted"
+status = "todo"
+
+[[paper]]
+id = "stephan2022"
+family = 3
+order = 8
+authors = "Stephan, Zhu"
+year = "2022"
+title = "Sparse random hypergraphs: Non-backtracking spectra and community detection"
+url = "https://doi.org/10.1109/focs54457.2022.00060"
+kind = "theory"
+root = "Stephan2022"
+status = "todo"
+note = "In the 2022 IEEE 63rd Annual Symposium on Foundations of Computer Science (FOCS 2022), pp. 567-575."
+
+[[paper]]
+id = "wang2023-limiting"
+family = 3
+order = 9
+authors = "Wang, Wood"
+year = "2023"
+title = "Limiting empirical spectral distribution for the non-backtracking matrix of an Erdős-Rényi random graph"
+url = "https://doi.org/10.1017/s096354832300024x"
+kind = "theory"
+root = "Wang2023Limiting"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -544,9 +1056,33 @@ root = "Batson2012"
 status = "todo"
 
 [[paper]]
-id = "spielman2014"
+id = "radicchi2013"
 family = 4
 order = 7
+authors = "Radicchi, Arenas"
+year = "2013"
+title = "Abrupt transition in the structural formation of interconnected networks"
+url = "https://doi.org/10.1038/nphys2761"
+kind = "theory"
+root = "Radicchi2013"
+status = "todo"
+
+[[paper]]
+id = "sole-ribalta2013"
+family = 4
+order = 8
+authors = "Solé-Ribalta, De Domenico, Kouvaris, Díaz-Guilera, Gómez, Arenas"
+year = "2013"
+title = "Spectral properties of the Laplacian of multiplex networks"
+url = "https://doi.org/10.1103/PhysRevE.88.032807"
+kind = "theory"
+root = "SoleRibalta2013"
+status = "todo"
+
+[[paper]]
+id = "spielman2014"
+family = 4
+order = 9
 authors = "Spielman, Teng"
 year = "2014"
 title = "Nearly Linear Time Algorithms for Preconditioning and Solving Symmetric, Diagonally Dominant Linear Systems"
@@ -558,7 +1094,7 @@ status = "todo"
 [[paper]]
 id = "von-luxburg2014"
 family = 4
-order = 8
+order = 10
 authors = "von Luxburg, Radl, Hein"
 year = "2014"
 title = "Hitting and Commute Times in Large Random Neighborhood Graphs"
@@ -567,3 +1103,459 @@ kind = "theory"
 root = "VonLuxburg2014"
 status = "todo"
 note = "Journal of Machine Learning Research 15 (2014), 1751-1798."
+
+[[paper]]
+id = "kapralov2017"
+family = 4
+order = 11
+authors = "Kapralov, Lee, Musco, Musco, Sidford"
+year = "2017"
+title = "Single Pass Spectral Sparsification in Dynamic Streams"
+url = "https://doi.org/10.1137/141002281"
+kind = "theory"
+root = "Kapralov2017"
+status = "todo"
+
+[[paper]]
+id = "kapralov2021"
+family = 4
+order = 12
+authors = "Kapralov, Krauthgamer, Tardos, Yoshida"
+year = "2021"
+title = "Towards tight bounds for spectral sparsification of hypergraphs"
+url = "https://doi.org/10.1145/3406325.3451061"
+kind = "theory+algorithm"
+root = "Kapralov2021"
+status = "todo"
+note = "In the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC 2021), pp. 598-611."
+
+# ---------------------------------------------------------------------------------------------
+# 5. Random walks and mixing times
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "gobel1974"
+family = 5
+order = 1
+authors = "Göbel, Jagers"
+year = "1974"
+title = "Random walks on graphs"
+url = "https://doi.org/10.1016/0304-4149(74)90001-5"
+kind = "theory"
+root = "Gobel1974"
+status = "todo"
+
+[[paper]]
+id = "aleliunas1979"
+family = 5
+order = 2
+authors = "Aleliunas, Karp, Lipton, Lovász, Rackoff"
+year = "1979"
+title = "Random walks, universal traversal sequences, and the complexity of maze problems"
+url = "https://doi.org/10.1109/sfcs.1979.34"
+kind = "theory"
+root = "Aleliunas1979"
+status = "todo"
+note = "In the 20th Annual Symposium on Foundations of Computer Science (FOCS 1979), pp. 218-223."
+
+[[paper]]
+id = "aldous1983-mixing"
+family = 5
+order = 3
+authors = "Aldous"
+year = "1983"
+title = "Random walks on finite groups and rapidly mixing markov chains"
+url = "https://doi.org/10.1007/bfb0068322"
+kind = "theory"
+root = "Aldous1983Mixing"
+status = "todo"
+note = "In Séminaire de Probabilités XVII, Lecture Notes in Mathematics 986, pp. 243-297."
+
+[[paper]]
+id = "aldous1983-visit"
+family = 5
+order = 4
+authors = "Aldous"
+year = "1983"
+title = "On the time taken by random walks on finite groups to visit every state"
+url = "https://doi.org/10.1007/bf00535260"
+kind = "theory"
+root = "Aldous1983Visit"
+status = "todo"
+
+[[paper]]
+id = "aldous1987"
+family = 5
+order = 5
+authors = "Aldous"
+year = "1987"
+title = "On the Markov chain simulation method for uniform combinatorial distributions and simulated annealing"
+url = "https://doi.org/10.1017/s0269964800000267"
+kind = "theory"
+root = "Aldous1987"
+status = "todo"
+
+[[paper]]
+id = "sinclair1989"
+family = 5
+order = 6
+authors = "Sinclair, Jerrum"
+year = "1989"
+title = "Approximate counting, uniform generation and rapidly mixing Markov chains"
+url = "https://doi.org/10.1016/0890-5401(89)90067-9"
+kind = "theory"
+root = "Sinclair1989"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "jerrum1989"
+family = 5
+order = 7
+authors = "Jerrum, Sinclair"
+year = "1989"
+title = "Approximating the permanent"
+url = "https://doi.org/10.1137/0218077"
+kind = "theory"
+root = "Jerrum1989"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "kahn1989"
+family = 5
+order = 8
+authors = "Kahn, Linial, Nisan, Saks"
+year = "1989"
+title = "On the cover time of random walks on graphs"
+url = "https://doi.org/10.1007/bf01048274"
+kind = "theory"
+root = "Kahn1989"
+status = "todo"
+
+[[paper]]
+id = "lovasz1990"
+family = 5
+order = 9
+authors = "Lovász, Simonovits"
+year = "1990"
+title = "The mixing rate of Markov chains, an isoperimetric inequality, and computing the volume"
+url = "https://doi.org/10.1109/fscs.1990.89553"
+kind = "theory"
+root = "Lovasz1990"
+status = "todo"
+note = "In the 31st Annual Symposium on Foundations of Computer Science (FOCS 1990), pp. 346-354."
+
+[[paper]]
+id = "sinclair1992"
+family = 5
+order = 10
+authors = "Sinclair"
+year = "1992"
+title = "Improved bounds for mixing rates of Markov chains and multicommodity flow"
+url = "https://doi.org/10.1017/s0963548300000390"
+kind = "theory"
+root = "Sinclair1992"
+status = "todo"
+
+[[paper]]
+id = "zuckerman1992"
+family = 5
+order = 11
+authors = "Zuckerman"
+year = "1992"
+title = "A technique for lower bounding the cover time"
+url = "https://doi.org/10.1137/0405007"
+kind = "theory"
+root = "Zuckerman1992"
+status = "todo"
+
+[[paper]]
+id = "jerrum1995"
+family = 5
+order = 12
+authors = "Jerrum"
+year = "1995"
+title = "A very simple algorithm for estimating the number of k-colorings of a low-degree graph"
+url = "https://doi.org/10.1002/rsa.3240070205"
+kind = "theory+algorithm"
+root = "Jerrum1995"
+status = "todo"
+
+[[paper]]
+id = "lovasz1996"
+family = 5
+order = 13
+authors = "Lovász"
+year = "1996"
+title = "Random Walks on Graphs: A Survey"
+url = "http://www.cs.yale.edu/publications/techreports/tr1029.pdf"
+kind = "survey"
+root = "Lovasz1996"
+status = "todo"
+note = "In Combinatorics, Paul Erdős is Eighty, Volume 2, Bolyai Society Mathematical Studies 2 (1996), pp. 353-397."
+
+[[paper]]
+id = "boyd2004"
+family = 5
+order = 14
+authors = "Boyd, Diaconis, Xiao"
+year = "2004"
+title = "Fastest Mixing Markov Chain on a Graph"
+url = "https://doi.org/10.1137/s0036144503423264"
+kind = "theory+algorithm"
+root = "Boyd2004"
+status = "todo"
+
+[[paper]]
+id = "berger2005"
+family = 5
+order = 15
+authors = "Berger, Kenyon, Mossel, Peres"
+year = "2005"
+title = "Glauber dynamics on trees and hyperbolic graphs"
+url = "https://doi.org/10.1007/s00440-004-0369-4"
+kind = "theory"
+root = "Berger2005"
+status = "todo"
+
+[[paper]]
+id = "morris2005"
+family = 5
+order = 16
+authors = "Morris, Peres"
+year = "2005"
+title = "Evolving sets, mixing and heat kernel bounds"
+url = "https://doi.org/10.1007/s00440-005-0434-7"
+kind = "theory"
+root = "Morris2005"
+status = "todo"
+
+[[paper]]
+id = "roch2005"
+family = 5
+order = 17
+authors = "Roch"
+year = "2005"
+title = "Bounding Fastest Mixing"
+url = "https://doi.org/10.1214/ecp.v10-1169"
+kind = "theory"
+root = "Roch2005"
+status = "todo"
+
+[[paper]]
+id = "alon2007"
+family = 5
+order = 18
+authors = "Alon, Benjamini, Lubetzky, Sodin"
+year = "2007"
+title = "Non-Backtracking Random Walks Mix Faster"
+url = "https://doi.org/10.1142/s0219199707002551"
+kind = "theory"
+root = "Alon2007"
+status = "todo"
+
+[[paper]]
+id = "martinelli2007"
+family = 5
+order = 19
+authors = "Martinelli, Sinclair, Weitz"
+year = "2007"
+title = "Fast mixing for independent sets, colorings, and other models on trees"
+url = "https://doi.org/10.1002/rsa.20132"
+kind = "theory+algorithm"
+root = "Martinelli2007"
+status = "todo"
+
+[[paper]]
+id = "fountoulakis2008"
+family = 5
+order = 20
+authors = "Fountoulakis, Reed"
+year = "2008"
+title = "The evolution of the mixing rate of a simple random walk on the giant component of a random graph"
+url = "https://doi.org/10.1002/rsa.20210"
+kind = "theory"
+root = "Fountoulakis2008"
+status = "todo"
+
+[[paper]]
+id = "nachmias2008"
+family = 5
+order = 21
+authors = "Nachmias, Peres"
+year = "2008"
+title = "Critical random graphs: Diameter and mixing time"
+url = "https://doi.org/10.1214/07-aop358"
+kind = "theory"
+root = "Nachmias2008"
+status = "todo"
+
+[[paper]]
+id = "boyd2009"
+family = 5
+order = 22
+authors = "Boyd, Diaconis, Parrilo, Xiao"
+year = "2009"
+title = "Fastest Mixing Markov Chain on Graphs with Symmetries"
+url = "https://doi.org/10.1137/070689413"
+kind = "theory"
+root = "Boyd2009"
+status = "todo"
+
+[[paper]]
+id = "cooper2009"
+family = 5
+order = 23
+authors = "Cooper, Frieze, Radzik"
+year = "2009"
+title = "Multiple Random Walks in Random Regular Graphs"
+url = "https://doi.org/10.1137/080729542"
+kind = "theory"
+root = "Cooper2009"
+status = "todo"
+
+[[paper]]
+id = "levin2010"
+family = 5
+order = 24
+authors = "Levin, Luczak, Peres"
+year = "2010"
+title = "Glauber dynamics for the mean-field Ising model: cut-off, critical power law, and metastability"
+url = "https://doi.org/10.1007/s00440-008-0189-z"
+kind = "theory"
+root = "Levin2010"
+status = "todo"
+
+[[paper]]
+id = "lubetzky2010"
+family = 5
+order = 25
+authors = "Lubetzky, Sly"
+year = "2010"
+title = "Cutoff phenomena for random walks on random regular graphs"
+url = "https://doi.org/10.1215/00127094-2010-029"
+kind = "theory"
+root = "Lubetzky2010"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "ding2012-cover"
+family = 5
+order = 26
+authors = "Ding, Lee, Peres"
+year = "2012"
+title = "Cover times, blanket times, and majorizing measures"
+url = "https://doi.org/10.4007/annals.2012.175.3.8"
+kind = "theory"
+root = "Ding2012Cover"
+status = "todo"
+
+[[paper]]
+id = "ding2012-mixing"
+family = 5
+order = 27
+authors = "Ding, Lubetzky, Peres"
+year = "2012"
+title = "Mixing time of near-critical random graphs"
+url = "https://doi.org/10.1214/11-aop647"
+kind = "theory"
+root = "Ding2012Mixing"
+status = "todo"
+
+[[paper]]
+id = "dyer2013"
+family = 5
+order = 28
+authors = "Dyer, Frieze, Hayes, Vigoda"
+year = "2013"
+title = "Randomly coloring constant degree graphs"
+url = "https://doi.org/10.1002/rsa.20451"
+kind = "theory"
+root = "Dyer2013"
+status = "todo"
+
+[[paper]]
+id = "mossel2013"
+family = 5
+order = 29
+authors = "Mossel, Sly"
+year = "2013"
+title = "Exact thresholds for Ising–Gibbs samplers on general graphs"
+url = "https://doi.org/10.1214/11-aop737"
+kind = "theory"
+root = "Mossel2013"
+status = "todo"
+
+[[paper]]
+id = "benjamini2014"
+family = 5
+order = 30
+authors = "Benjamini, Kozma, Wormald"
+year = "2014"
+title = "The mixing time of the giant component of a random graph"
+url = "https://doi.org/10.1002/rsa.20539"
+kind = "theory"
+root = "Benjamini2014"
+status = "todo"
+
+[[paper]]
+id = "lubetzky2016"
+family = 5
+order = 31
+authors = "Lubetzky, Peres"
+year = "2016"
+title = "Cutoff on all Ramanujan graphs"
+url = "https://doi.org/10.1007/s00039-016-0382-7"
+kind = "theory"
+root = "Lubetzky2016"
+status = "todo"
+
+[[paper]]
+id = "ben-hamou2017"
+family = 5
+order = 32
+authors = "Ben-Hamou, Salez"
+year = "2017"
+title = "Cutoff for nonbacktracking random walks on sparse random graphs"
+url = "https://doi.org/10.1214/16-aop1100"
+kind = "theory"
+root = "BenHamou2017"
+status = "todo"
+
+[[paper]]
+id = "berestycki2018"
+family = 5
+order = 33
+authors = "Berestycki, Lubetzky, Peres, Sly"
+year = "2018"
+title = "Random walks on the random graph"
+url = "https://doi.org/10.1214/17-aop1189"
+kind = "theory"
+root = "Berestycki2018"
+status = "todo"
+
+[[paper]]
+id = "anari2024"
+family = 5
+order = 34
+authors = "Anari, Liu, Oveis Gharan"
+year = "2024"
+title = "Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model"
+url = "https://doi.org/10.1137/20m1367696"
+kind = "theory"
+root = "Anari2024"
+status = "todo"
+
+[[paper]]
+id = "chen2026-mixing"
+family = 5
+order = 35
+authors = "Chen, Liu, Vigoda"
+year = "2026"
+title = "Optimal Mixing of Glauber Dynamics: Entropy Factorization via High-Dimensional Expansion"
+url = "https://doi.org/10.1137/21m1443340"
+kind = "theory"
+root = "Chen2026Mixing"
+status = "todo"

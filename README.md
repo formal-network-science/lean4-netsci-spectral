@@ -4,7 +4,8 @@
 
 Lean 4 formalizations of papers on spectral graph theory: the spectra of Laplacians and of the
 adjacency matrix, cuts and expansion, the perturbation and concentration of spectra,
-non-backtracking operators, and effective resistances and sparsification.
+non-backtracking operators, effective resistances and sparsification, and random walks and their
+mixing times.
 
 This repository is a hub of theory in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library [`NetSciSpectral`](NetSciSpectral), for what two or more of its
@@ -24,11 +25,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 18 | 1 | 0 | 0 | 17 |
-| [2. Perturbation and concentration](#2-perturbation-and-concentration) | 9 | 0 | 0 | 0 | 9 |
-| [3. Non-backtracking operators](#3-non-backtracking-operators) | 6 | 0 | 0 | 0 | 6 |
-| [4. Resistance and sparsification](#4-resistance-and-sparsification) | 8 | 0 | 0 | 0 | 8 |
-| **All** | **41** | **1** | **0** | **0** | **40** |
+| [1. Laplacians, cuts and expansion](#1-laplacians-cuts-and-expansion) | 45 | 1 | 0 | 0 | 44 |
+| [2. Perturbation and concentration](#2-perturbation-and-concentration) | 20 | 0 | 0 | 0 | 20 |
+| [3. Non-backtracking operators](#3-non-backtracking-operators) | 9 | 0 | 0 | 0 | 9 |
+| [4. Resistance and sparsification](#4-resistance-and-sparsification) | 12 | 0 | 0 | 0 | 12 |
+| [5. Random walks and mixing times](#5-random-walks-and-mixing-times) | 35 | 0 | 0 | 0 | 35 |
+| **All** | **121** | **1** | **0** | **0** | **120** |
 
 <!-- END catalog:summary -->
 
@@ -48,25 +50,53 @@ The starred papers (★) are a shorter route through the field.
 - [x] ★ Fiedler (1973), [Algebraic connectivity of graphs](https://doi.org/10.21136/CMJ.1973.101168): [lean4-fiedler1973](https://github.com/formal-network-science/lean4-fiedler1973)
 - [ ] Donath, Hoffman (1973), [Lower Bounds for the Partitioning of Graphs](https://doi.org/10.1147/rd.175.0420)
 - [ ] Fiedler (1975), [A property of eigenvectors of nonnegative symmetric matrices and its application to graph theory](https://doi.org/10.21136/CMJ.1975.101357)
+- [ ] Fiedler (1975), [Eigenvectors of acyclic matrices](https://doi.org/10.21136/cmj.1975.101356)
+- [ ] Bassalygo (1981), [Asymptotically optimal switching circuits](https://www.mathnet.ru/eng/ppi1410)
 - [ ] Dodziuk (1984), [Difference equations, isoperimetric inequality and transience of certain random walks](https://doi.org/10.1090/S0002-9947-1984-0743744-X)
 - [ ] ★ Alon, Milman (1985), [λ1, Isoperimetric inequalities for graphs, and superconcentrators](https://doi.org/10.1016/0095-8956(85)90092-9)
 - [ ] Alon (1986), [Eigenvalues and expanders](https://doi.org/10.1007/BF02579166)
+- [ ] Alon (1986), [Eigenvalues, geometric expanders, sorting in rounds, and Ramsey theory](https://doi.org/10.1007/bf02579382)
 - [ ] ★ Lubotzky, Phillips, Sarnak (1988), [Ramanujan graphs](https://doi.org/10.1007/BF02126799)
 - [ ] Lawler, Sokal (1988), [Bounds on the L² spectrum for Markov chains and Markov processes: a generalization of Cheeger’s inequality](https://doi.org/10.1090/S0002-9947-1988-0930082-9)
-- [ ] Sinclair, Jerrum (1989), [Approximate counting, uniform generation and rapidly mixing Markov chains](https://doi.org/10.1016/0890-5401(89)90067-9)
+- [ ] Alon, Chung (1988), [Explicit construction of linear sized tolerant networks](https://doi.org/10.1016/0012-365x(88)90189-6)
 - [ ] Nilli (1991), [On the second eigenvalue of a graph](https://doi.org/10.1016/0012-365X(91)90112-F)
+- [ ] Alon, Roichman (1994), [Random Cayley graphs and expanders](https://doi.org/10.1002/rsa.3240050203)
+- [ ] Alon, Feige, Wigderson, Zuckerman (1995), [Derandomized graph products](https://doi.org/10.1007/bf01277956)
+- [ ] Linial, London, Rabinovich (1995), [The geometry of graphs and some of its algorithmic applications](https://doi.org/10.1007/bf01200757)
+- [ ] Chung (1996), [Laplacians of graphs and Cheeger's inequalities](https://fanchung.ucsd.edu/wp/cheeger.pdf)
+- [ ] Alon (1997), [On the Edge-Expansion of Graphs](https://doi.org/10.1017/s096354839700299x)
+- [ ] Alon, Kahale (1998), [Approximating the independence number via the ϑ-function](https://doi.org/10.1007/bf01581168)
+- [ ] Charikar, Chekuri, Goel, Guha (1998), [Rounding via trees: deterministic approximation algorithms for group Steiner trees and k-median](https://doi.org/10.1145/276698.276719)
 - [ ] Leighton, Rao (1999), [Multicommodity max-flow min-cut theorems and their use in designing approximation algorithms](https://doi.org/10.1145/331524.331526)
+- [ ] Alon, Lubotzky, Wigderson (2001), [Semi-direct product in groups and zig-zag product in graphs: connections and applications](https://doi.org/10.1109/sfcs.2001.959939)
+- [ ] Capalbo, Reingold, Vadhan, Wigderson (2002), [Randomness conductors and constant-degree lossless expanders](https://doi.org/10.1145/509907.510003)
+- [ ] Estrada, Rodríguez-Velázquez (2005), [Spectral measures of bipartivity in complex networks](https://doi.org/10.1103/PhysRevE.72.046105)
+- [ ] Lee (2005), [On distance scales, embeddings, and efficient relaxations of the cut cone](https://homes.cs.washington.edu/~jrl/papers/pdf/soda05-full.pdf)
 - [ ] Hoory, Linial, Wigderson (2006), [Expander graphs and their applications](https://doi.org/10.1090/S0273-0979-06-01126-8)
+- [ ] Spielman, Teng (2007), [Spectral partitioning works: Planar graphs and finite element meshes](https://doi.org/10.1016/j.laa.2006.07.020)
+- [ ] Christofides, Markström (2008), [Expansion properties of random Cayley graphs and vertex transitive graphs via matrix martingales](https://doi.org/10.1002/rsa.20177)
+- [ ] Orecchia, Schulman, Vazirani, Vishnoi (2008), [On partitioning graphs via single commodity flows](https://doi.org/10.1145/1374376.1374442)
 - [ ] Arora, Rao, Vazirani (2009), [Expander flows, geometric embeddings and graph partitioning](https://doi.org/10.1145/1502793.1502794)
+- [ ] Khandekar, Rao, Vazirani (2009), [Graph partitioning using single commodity flows](https://doi.org/10.1145/1538902.1538903)
 - [ ] Louis, Raghavendra, Tetali, Vempala (2012), [Many sparse cuts via higher eigenvalues](https://doi.org/10.1145/2213977.2214079)
 - [ ] Kwok, Lau, Lee, Oveis Gharan, Trevisan (2013), [Improved Cheeger's inequality: analysis of spectral partitioning algorithms through higher order spectral gap](https://doi.org/10.1145/2488608.2488611)
 - [ ] ★ Lee, Oveis Gharan, Trevisan (2014), [Multiway Spectral Partitioning and Higher-Order Cheeger Inequalities](https://doi.org/10.1145/2665063)
+- [ ] Makarychev, Makarychev, Vijayaraghavan (2014), [Constant factor approximation for balanced cut in the PIE model](https://doi.org/10.1145/2591796.2591841)
 - [ ] Marcus, Spielman, Srivastava (2015), [Interlacing families I: Bipartite Ramanujan graphs of all degrees](https://doi.org/10.4007/annals.2015.182.1.7)
 - [ ] Peng, Sun, Zanetti (2017), [Partitioning Well-Clustered Graphs: Spectral Clustering Works!](https://doi.org/10.1137/15M1047209)
+- [ ] Mohanty, O'Donnell, Paredes (2020), [Explicit near-Ramanujan graphs of every degree](https://doi.org/10.1145/3357713.3384231)
+- [ ] O'Donnell, Wu (2020), [Explicit near-fully X-Ramanujan graphs](https://doi.org/10.1109/focs46700.2020.00101)
+- [ ] Alon (2021), [Explicit Expanders of Every Degree and Size](https://doi.org/10.1007/s00493-020-4429-x)
+- [ ] Kwok, Lau, Tung (2022), [Cheeger Inequalities for Vertex Expansion and Reweighted Eigenvalues](https://doi.org/10.1109/focs54457.2022.00042)
+- [ ] Lau, Tung, Wang (2023), [Cheeger Inequalities for Directed Graphs and Hypergraphs using Reweighted Eigenvalues](https://doi.org/10.1145/3564246.3585139)
+- [ ] Eldén (2024), [Multiway Spectral Graph Partitioning: Cut Functions, Cheeger Inequalities, and a Simple Algorithm](https://doi.org/10.1137/23m1551936)
+- [ ] Makarychev, Makarychev, Shan, Vijayaraghavan (2024), [Higher-Order Cheeger Inequality for Partitioning with Buffers](https://doi.org/10.1137/1.9781611977912.80)
+- [ ] Huang, Gleich (2026), [A Cheeger Inequality for Size-Specific Conductance](https://doi.org/10.1016/j.disc.2026.115298)
 
 ### 2. Perturbation and concentration
 
 - [ ] Friedman, Kahn, Szemerédi (1989), [On the Second Eigenvalue in Random Regular Graphs](https://doi.org/10.1145/73007.73063)
+- [ ] Friedman (1991), [On the second eigenvalue and random walks in random d-regular graphs](https://doi.org/10.1007/bf01275669)
 - [ ] Alon, Kahale (1997), [A Spectral Technique for Coloring Random 3-Colorable Graphs](https://doi.org/10.1137/S0097539794270248)
 - [ ] Chung, Lu, Vu (2003), [Spectra of random graphs with given expected degrees](https://doi.org/10.1073/pnas.0937490100)
 - [ ] Krivelevich, Sudakov (2003), [The Largest Eigenvalue of Sparse Random Graphs](https://doi.org/10.1017/S0963548302005424)
@@ -74,7 +104,17 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Friedman (2008), [A proof of Alon’s second eigenvalue conjecture and related problems](https://doi.org/10.1090/memo/0910)
 - [ ] Oliveira (2009), [Concentration of the adjacency matrix and of the Laplacian in random graphs with independent edges](https://arxiv.org/abs/0911.0600)
 - [ ] Chung, Radcliffe (2011), [On the Spectra of General Random Graphs](https://doi.org/10.37236/702)
+- [ ] Friedman, Kohler (2014), [The relativized second eigenvalue conjecture of Alon](https://arxiv.org/abs/1403.3462)
 - [ ] ★ Le, Levina, Vershynin (2017), [Concentration and regularization of random graphs](https://doi.org/10.1002/rsa.20713)
+- [ ] Benaych-Georges, Bordenave, Knowles (2020), [Spectral radii of sparse random matrices](https://doi.org/10.1214/19-aihp1033)
+- [ ] Alt, Ducatez, Knowles (2021), [Extremal eigenvalues of critical Erdős–Rényi graphs](https://doi.org/10.1214/20-aop1483)
+- [ ] Brito, Dumitriu, Harris (2022), [Spectral gap in random bipartite biregular graphs and applications](https://doi.org/10.1017/s0963548321000249)
+- [ ] Sarid (2023), [The spectral gap of random regular graphs](https://doi.org/10.1002/rsa.21150)
+- [ ] Zhu (2023), [On the Second Eigenvalue of Random Bipartite Biregular Graphs](https://doi.org/10.1007/s10959-022-01190-0)
+- [ ] He (2024), [Spectral Gap and Edge Universality of Dense Random Regular Graphs](https://doi.org/10.1007/s00220-024-05063-x)
+- [ ] Huang, McKenzie, Yau (2024), [Ramanujan Property and Edge Universality of Random Regular Graphs](https://arxiv.org/abs/2412.20263)
+- [ ] Huang, Yau (2024), [Spectrum of random d-regular graphs up to the edge](https://doi.org/10.1002/cpa.22176)
+- [ ] Chen, Garza-Vargas, Tropp, van Handel (2026), [A new approach to strong convergence](https://doi.org/10.4007/annals.2026.203.2.4)
 
 ### 3. Non-backtracking operators
 
@@ -84,6 +124,9 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Angel, Friedman, Hoory (2015), [The non-backtracking spectrum of the universal cover of a graph](https://doi.org/10.1090/S0002-9947-2014-06255-7)
 - [ ] ★ Bordenave, Lelarge, Massoulié (2018), [Nonbacktracking spectrum of random graphs: Community detection and nonregular Ramanujan graphs](https://doi.org/10.1214/16-AOP1142)
 - [ ] Bordenave (2020), [A new proof of Friedman's second eigenvalue theorem and its extension to random lifts](https://doi.org/10.24033/asens.2450)
+- [ ] Stephan, Massoulié (2022), [Non-backtracking spectra of weighted inhomogeneous random graphs](https://doi.org/10.4171/msl/34)
+- [ ] Stephan, Zhu (2022), [Sparse random hypergraphs: Non-backtracking spectra and community detection](https://doi.org/10.1109/focs54457.2022.00060)
+- [ ] Wang, Wood (2023), [Limiting empirical spectral distribution for the non-backtracking matrix of an Erdős-Rényi random graph](https://doi.org/10.1017/s096354832300024x)
 
 ### 4. Resistance and sparsification
 
@@ -93,8 +136,50 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Spielman, Srivastava (2011), [Graph Sparsification by Effective Resistances](https://doi.org/10.1137/080734029)
 - [ ] Spielman, Teng (2011), [Spectral Sparsification of Graphs](https://doi.org/10.1137/08074489X)
 - [ ] Batson, Spielman, Srivastava (2012), [Twice-Ramanujan Sparsifiers](https://doi.org/10.1137/090772873)
+- [ ] Radicchi, Arenas (2013), [Abrupt transition in the structural formation of interconnected networks](https://doi.org/10.1038/nphys2761)
+- [ ] Solé-Ribalta, De Domenico, Kouvaris, Díaz-Guilera, Gómez, Arenas (2013), [Spectral properties of the Laplacian of multiplex networks](https://doi.org/10.1103/PhysRevE.88.032807)
 - [ ] Spielman, Teng (2014), [Nearly Linear Time Algorithms for Preconditioning and Solving Symmetric, Diagonally Dominant Linear Systems](https://doi.org/10.1137/090771430)
 - [ ] von Luxburg, Radl, Hein (2014), [Hitting and Commute Times in Large Random Neighborhood Graphs](https://www.jmlr.org/papers/v15/vonluxburg14a.html)
+- [ ] Kapralov, Lee, Musco, Musco, Sidford (2017), [Single Pass Spectral Sparsification in Dynamic Streams](https://doi.org/10.1137/141002281)
+- [ ] Kapralov, Krauthgamer, Tardos, Yoshida (2021), [Towards tight bounds for spectral sparsification of hypergraphs](https://doi.org/10.1145/3406325.3451061)
+
+### 5. Random walks and mixing times
+
+- [ ] Göbel, Jagers (1974), [Random walks on graphs](https://doi.org/10.1016/0304-4149(74)90001-5)
+- [ ] Aleliunas, Karp, Lipton, Lovász, Rackoff (1979), [Random walks, universal traversal sequences, and the complexity of maze problems](https://doi.org/10.1109/sfcs.1979.34)
+- [ ] Aldous (1983), [Random walks on finite groups and rapidly mixing markov chains](https://doi.org/10.1007/bfb0068322)
+- [ ] Aldous (1983), [On the time taken by random walks on finite groups to visit every state](https://doi.org/10.1007/bf00535260)
+- [ ] Aldous (1987), [On the Markov chain simulation method for uniform combinatorial distributions and simulated annealing](https://doi.org/10.1017/s0269964800000267)
+- [ ] ★ Sinclair, Jerrum (1989), [Approximate counting, uniform generation and rapidly mixing Markov chains](https://doi.org/10.1016/0890-5401(89)90067-9)
+- [ ] ★ Jerrum, Sinclair (1989), [Approximating the permanent](https://doi.org/10.1137/0218077)
+- [ ] Kahn, Linial, Nisan, Saks (1989), [On the cover time of random walks on graphs](https://doi.org/10.1007/bf01048274)
+- [ ] Lovász, Simonovits (1990), [The mixing rate of Markov chains, an isoperimetric inequality, and computing the volume](https://doi.org/10.1109/fscs.1990.89553)
+- [ ] Sinclair (1992), [Improved bounds for mixing rates of Markov chains and multicommodity flow](https://doi.org/10.1017/s0963548300000390)
+- [ ] Zuckerman (1992), [A technique for lower bounding the cover time](https://doi.org/10.1137/0405007)
+- [ ] Jerrum (1995), [A very simple algorithm for estimating the number of k-colorings of a low-degree graph](https://doi.org/10.1002/rsa.3240070205)
+- [ ] Lovász (1996), [Random Walks on Graphs: A Survey](http://www.cs.yale.edu/publications/techreports/tr1029.pdf)
+- [ ] Boyd, Diaconis, Xiao (2004), [Fastest Mixing Markov Chain on a Graph](https://doi.org/10.1137/s0036144503423264)
+- [ ] Berger, Kenyon, Mossel, Peres (2005), [Glauber dynamics on trees and hyperbolic graphs](https://doi.org/10.1007/s00440-004-0369-4)
+- [ ] Morris, Peres (2005), [Evolving sets, mixing and heat kernel bounds](https://doi.org/10.1007/s00440-005-0434-7)
+- [ ] Roch (2005), [Bounding Fastest Mixing](https://doi.org/10.1214/ecp.v10-1169)
+- [ ] Alon, Benjamini, Lubetzky, Sodin (2007), [Non-Backtracking Random Walks Mix Faster](https://doi.org/10.1142/s0219199707002551)
+- [ ] Martinelli, Sinclair, Weitz (2007), [Fast mixing for independent sets, colorings, and other models on trees](https://doi.org/10.1002/rsa.20132)
+- [ ] Fountoulakis, Reed (2008), [The evolution of the mixing rate of a simple random walk on the giant component of a random graph](https://doi.org/10.1002/rsa.20210)
+- [ ] Nachmias, Peres (2008), [Critical random graphs: Diameter and mixing time](https://doi.org/10.1214/07-aop358)
+- [ ] Boyd, Diaconis, Parrilo, Xiao (2009), [Fastest Mixing Markov Chain on Graphs with Symmetries](https://doi.org/10.1137/070689413)
+- [ ] Cooper, Frieze, Radzik (2009), [Multiple Random Walks in Random Regular Graphs](https://doi.org/10.1137/080729542)
+- [ ] Levin, Luczak, Peres (2010), [Glauber dynamics for the mean-field Ising model: cut-off, critical power law, and metastability](https://doi.org/10.1007/s00440-008-0189-z)
+- [ ] ★ Lubetzky, Sly (2010), [Cutoff phenomena for random walks on random regular graphs](https://doi.org/10.1215/00127094-2010-029)
+- [ ] Ding, Lee, Peres (2012), [Cover times, blanket times, and majorizing measures](https://doi.org/10.4007/annals.2012.175.3.8)
+- [ ] Ding, Lubetzky, Peres (2012), [Mixing time of near-critical random graphs](https://doi.org/10.1214/11-aop647)
+- [ ] Dyer, Frieze, Hayes, Vigoda (2013), [Randomly coloring constant degree graphs](https://doi.org/10.1002/rsa.20451)
+- [ ] Mossel, Sly (2013), [Exact thresholds for Ising–Gibbs samplers on general graphs](https://doi.org/10.1214/11-aop737)
+- [ ] Benjamini, Kozma, Wormald (2014), [The mixing time of the giant component of a random graph](https://doi.org/10.1002/rsa.20539)
+- [ ] Lubetzky, Peres (2016), [Cutoff on all Ramanujan graphs](https://doi.org/10.1007/s00039-016-0382-7)
+- [ ] Ben-Hamou, Salez (2017), [Cutoff for nonbacktracking random walks on sparse random graphs](https://doi.org/10.1214/16-aop1100)
+- [ ] Berestycki, Lubetzky, Peres, Sly (2018), [Random walks on the random graph](https://doi.org/10.1214/17-aop1189)
+- [ ] Anari, Liu, Oveis Gharan (2024), [Spectral Independence in High-Dimensional Expanders and Applications to the Hardcore Model](https://doi.org/10.1137/20m1367696)
+- [ ] Chen, Liu, Vigoda (2026), [Optimal Mixing of Glauber Dynamics: Entropy Factorization via High-Dimensional Expansion](https://doi.org/10.1137/21m1443340)
 
 <!-- END catalog:papers -->
 
